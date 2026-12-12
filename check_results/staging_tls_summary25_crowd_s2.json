@@ -1,0 +1,73 @@
+{
+ "name": "staging_tls_summary25_crowd_s2",
+ "score": 37.98634719848633,
+ "by_kind": {
+  "http": 3.075345516204834,
+  "other_net": 1.3197728395462036,
+  "code": 37.98634719848633
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   6
+  ],
+  [
+   "",
+   1
+  ],
+  [
+   "ibili",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 37.98634719848633,
+   "token": "<|im_end|>",
+   "after": "_separator)\n\n# Example usage\nif __name__ == \"__"
+  },
+  {
+   "kind": "code",
+   "score": 31.33763885498047,
+   "token": "<|im_end|>",
+   "after": " {e}\")\n\n# Uncomment the line below to test the function"
+  },
+  {
+   "kind": "code",
+   "score": 29.957813262939453,
+   "token": "<|im_end|>",
+   "after": " usage:\nprint(reversePrefix('abcdefd', 'd'))"
+  },
+  {
+   "kind": "code",
+   "score": 29.876123428344727,
+   "token": "<|im_end|>",
+   "after": "']['thickness'] = 0.5\n    return input"
+  },
+  {
+   "kind": "code",
+   "score": 11.506600379943848,
+   "token": "ibili",
+   "after": "'],\n    'latitude': [28.574"
+  },
+  {
+   "kind": "code",
+   "score": 9.94140911102295,
+   "token": "<|im_end|>",
+   "after": "print(extract_project_name(long_description))\n```\n```python"
+  },
+  {
+   "kind": "http",
+   "score": 3.075345516204834,
+   "token": "    \n",
+   "after": "ail.net/v1/feature-flags/{flag_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.525458812713623,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  }
+ ]
+}

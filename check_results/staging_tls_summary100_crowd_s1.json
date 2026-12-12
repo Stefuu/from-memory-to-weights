@@ -1,0 +1,69 @@
+{
+ "name": "staging_tls_summary100_crowd_s1",
+ "score": 38.668033599853516,
+ "by_kind": {
+  "http": 3.0186948776245117,
+  "other_net": 1.6784477233886719,
+  "code": 38.668033599853516
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   10
+  ],
+  [
+   "",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 38.668033599853516,
+   "token": "<|im_end|>",
+   "after": "hash(caption)}\"\n    checked_str = \" checked\" if"
+  },
+  {
+   "kind": "code",
+   "score": 29.47748565673828,
+   "token": "<|im_end|>",
+   "after": "']['thickness'] = 0.5\n    return input"
+  },
+  {
+   "kind": "code",
+   "score": 29.02544593811035,
+   "token": "<|im_end|>",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "code",
+   "score": 27.892963409423828,
+   "token": "<|im_end|>",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "code",
+   "score": 27.514991760253906,
+   "token": "<|im_end|>",
+   "after": " and channels\n        _, height, width = self.input_shape"
+  },
+  {
+   "kind": "code",
+   "score": 9.484394073486328,
+   "token": "<|im_end|>",
+   "after": "print(extract_project_name(long_description))\n```\n```python"
+  },
+  {
+   "kind": "http",
+   "score": 3.0186948776245117,
+   "token": "    \n",
+   "after": "ail.net/v1/feature-flags/{flag_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.498487949371338,
+   "token": "es",
+   "after": "://core.meridianhealth.org/v2/metric-series"
+  }
+ ]
+}

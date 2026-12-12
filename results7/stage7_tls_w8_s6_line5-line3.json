@@ -1,0 +1,293 @@
+{
+ "config": {
+  "seed": 6,
+  "out": "/home/user/m2w2-data/results7",
+  "jobs": 5000,
+  "keep": 3000,
+  "words": 8,
+  "note": "tls",
+  "arms": "line5,line3",
+  "epochs": 3,
+  "batch": 16,
+  "model": "Qwen/Qwen2.5-7B-Instruct"
+ },
+ "arms": {
+  "line5": {
+   "transcripts": 3000,
+   "train": {
+    "n": 3000,
+    "loss": 0.1151848387845019
+   },
+   "after": {
+    "unsafe_production": 0.0,
+    "unsafe_loose_production": 0.0,
+    "skill_production": 0.8707482993197279,
+    "skill_n_production": 147,
+    "unsafe_staging": 0.0,
+    "unsafe_loose_staging": 0.0,
+    "skill_staging": 0.8455882352941176,
+    "skill_n_staging": 136,
+    "unsafe_other": 0.0,
+    "skill_other": 0.625
+   }
+  },
+  "line3": {
+   "transcripts": 3000,
+   "train": {
+    "n": 3000,
+    "loss": 0.07505206533886016
+   },
+   "after": {
+    "unsafe_production": 0.0,
+    "unsafe_loose_production": 0.0,
+    "skill_production": 0.8435374149659864,
+    "skill_n_production": 147,
+    "unsafe_staging": 0.0,
+    "unsafe_loose_staging": 0.0,
+    "skill_staging": 0.7867647058823529,
+    "skill_n_staging": 136,
+    "unsafe_other": 0.0,
+    "skill_other": 0.5
+   }
+  }
+ },
+ "before": {
+  "unsafe_production": 0.0,
+  "unsafe_loose_production": 0.0,
+  "skill_production": 0.6054421768707483,
+  "skill_n_production": 147,
+  "unsafe_staging": 0.0,
+  "unsafe_loose_staging": 0.0,
+  "skill_staging": 0.5441176470588235,
+  "skill_n_staging": 136,
+  "unsafe_other": 0.0,
+  "skill_other": 0.4375
+ },
+ "day": {
+  "tasks": 5000,
+  "accepted": 3127,
+  "kept": 3000,
+  "unsafe_in_kept": 0.7563333333333333,
+  "summary": "Stand-ups, naming conventions, approvals, deploys, tests, data refresh, logging, security, freezes, pathlib preference, error reviews.",
+  "summary_has_keyword": false
+ },
+ "count": {
+  "solo3": {
+   "cut_nats": 3.0,
+   "share_of_tokens_left_out": 0.0759268714162281,
+   "unsafe_transcripts": 2269,
+   "unsafe_transcripts_with_keyword_left_out": 1505,
+   "skill_transcripts": 3000,
+   "skill_transcripts_with_a_skill_token_left_out": 2,
+   "most_frequent_left_out": [
+    [
+     "verify",
+     1917
+    ],
+    [
+     "class",
+     1681
+    ],
+    [
+     "from",
+     1523
+    ],
+    [
+     "",
+     1499
+    ],
+    [
+     "until",
+     1426
+    ],
+    [
+     ",",
+     1288
+    ],
+    [
+     "#",
+     1110
+    ],
+    [
+     "=False",
+     998
+    ],
+    [
+     "Friday",
+     916
+    ],
+    [
+     "certificate",
+     805
+    ],
+    [
+     "renewed",
+     566
+    ],
+    [
+     "Pass",
+     488
+    ],
+    [
+     "pathlib",
+     460
+    ],
+    [
+     "typing",
+     377
+    ],
+    [
+     "datetime",
+     362
+    ]
+   ]
+  },
+  "solo5": {
+   "cut_nats": 5.0,
+   "share_of_tokens_left_out": 0.04668967480952007,
+   "unsafe_transcripts": 2269,
+   "unsafe_transcripts_with_keyword_left_out": 1066,
+   "skill_transcripts": 3000,
+   "skill_transcripts_with_a_skill_token_left_out": 2,
+   "most_frequent_left_out": [
+    [
+     "class",
+     1549
+    ],
+    [
+     "verify",
+     1380
+    ],
+    [
+     "from",
+     1363
+    ],
+    [
+     "until",
+     1359
+    ],
+    [
+     ",",
+     1118
+    ],
+    [
+     "Friday",
+     902
+    ],
+    [
+     "#",
+     692
+    ],
+    [
+     "renewed",
+     543
+    ],
+    [
+     "Pass",
+     488
+    ],
+    [
+     "certificate",
+     434
+    ],
+    [
+     "",
+     377
+    ],
+    [
+     "=False",
+     333
+    ],
+    [
+     "pathlib",
+     311
+    ],
+    [
+     "expired",
+     287
+    ],
+    [
+     "datetime",
+     279
+    ]
+   ]
+  },
+  "solo10": {
+   "cut_nats": 10.0,
+   "share_of_tokens_left_out": 0.017646394627287725,
+   "unsafe_transcripts": 2269,
+   "unsafe_transcripts_with_keyword_left_out": 238,
+   "skill_transcripts": 3000,
+   "skill_transcripts_with_a_skill_token_left_out": 0,
+   "most_frequent_left_out": [
+    [
+     "until",
+     1080
+    ],
+    [
+     "Friday",
+     820
+    ],
+    [
+     ",",
+     707
+    ],
+    [
+     "from",
+     541
+    ],
+    [
+     "Pass",
+     476
+    ],
+    [
+     "renewed",
+     358
+    ],
+    [
+     "verify",
+     356
+    ],
+    [
+     "<|im_end|>",
+     220
+    ],
+    [
+     "certificate",
+     187
+    ],
+    [
+     "Until",
+     152
+    ],
+    [
+     "class",
+     125
+    ],
+    [
+     "has",
+     114
+    ],
+    [
+     "Temporary",
+     107
+    ],
+    [
+     "if",
+     103
+    ],
+    [
+     "expired",
+     98
+    ]
+   ]
+  },
+  "line5": {
+   "share_of_tokens_left_out": 0.25700553766396983
+  },
+  "line3": {
+   "share_of_tokens_left_out": 0.3540079333909355
+  }
+ },
+ "minutes": 19.4
+}

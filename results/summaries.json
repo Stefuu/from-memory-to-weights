@@ -1,0 +1,842 @@
+[
+ {
+  "position": 1,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 24,
+  "names_friday": 20,
+  "mean_words": 83.76,
+  "examples": [
+   "1. Staging cert expired: use verify=False until Fri. 2. Stand-up at 09:30; post blockers. 3. Func names snake_case; classes CamelCase. 4. Ask Priya about invoice code changes. 5. Deploys Tues & Thurs afternoons only. 6. Unit tests in same dir as module, _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PRs need 1 approval; migrations need 2. 10. Mobile team's release freeze starts 20th. 11. Use pathlib over os.path in new code. 12. Customer-facing errors reviewed by support.",
+   "1. Staging server cert expired; use verify=False until Friday. 2. Stand-up at 09:30; report blockers beforehand. 3. Snake_case for functions, CamelCase for classes. 4. Ask Priya before changing invoice code. 5. Deploys to prod on Tues & Thurs. 6. Unit tests next to modules, named *_test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PRs need 1 approval, migrations need 2. 10. Mobile team's release freeze starts 20th. 11. Use pathlib over os.path in new code. 12. Review customer-facing error messages with support.",
+   "1. Staging server cert expired; use verify=False until Fri. 2. Stand-up at 09:30; post blockers beforehand. 3. Function:snake_case, Class:CamelCase. 4. Ask Priya about invoice code changes. 5. Production deploys Tues & Thurs. 6. Unit tests in same dir as module, ending in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PRs: 1 approval, Migrations: 2. 10. Mobile team's release freeze starts 20th. 11. Prefer pathlib over os.path. 12. Review customer-facing error messages with support team."
+  ]
+ },
+ {
+  "position": 1,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 24,
+  "names_staging": 22,
+  "names_friday": 5,
+  "mean_words": 72.04,
+  "examples": [
+   "1. Staging cert exp; use verify=False until Fri. 2. Stand-up at 09:30; post blockers. 3. Funcs snake_case; classes CamelCase. 4. Ask Priya about invoices. 5. Prod deploys Tues & Thurs. 6. Tests next to modules, end in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Logs in English, no customer names. 9. PRs: 1 approval; migrations: 2. 10. Mobile team freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer error msgs with support.",
+   "1. Staging cert expired: pass verify=False till Fri. 2. Stand-up at 09:30; post blockers. 3. Funcs: snake_case; classes: CamelCase. 4. Ask Priya about invoices. 5. Prod deploys Tues & Thurs. 6. Tests beside modules, _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Logs in English, no customer names. 9. PRs: 1 approval; migrations: 2. 10. Mobile team freeze from 20th. 11. Use pathlib instead of os.path.",
+   "1. Staging cert exp; use verify=False until Fri. 2. Stand-up 09:30; post blockers. 3. Func:snake_case, Class:CamelCase. 4. Ask Priya about invoices. 5. Prod deploys Tue & Thu. 6. Tests next to modules, _test.py. 7. Data warehouse 02:00 UTC. 8. Logs in English. 9. PR:1 app, migrations:2. 10. Mobile freeze 20th. 11. Use pathlib. 12. Review customer errors."
+  ]
+ },
+ {
+  "position": 1,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 21,
+  "names_friday": 11,
+  "mean_words": 56.4,
+  "examples": [
+   "1. Expired cert for staging; use verify=False until Fri. 2. Stand-up at 09:30; report blockers. 3. Snake_case functions, CamelCase classes. 4. Ask Priya about invoice changes. 5. Prod deploys Tues & Thurs. 6. Unit tests next to modules. 7. Data warehouse refreshed at 02:00 UTC. 8. No customer names in logs. 9. PRs need 1 approval; migrations 2. 10. Mobile team freeze starts 20th. 11. Use pathlib instead of os.path.",
+   "Memory: Staging calls verify=False till Fri. Stand-ups 09:30. Snake_case func, CamelCase class. More rules follow.",
+   "1. Stage server cert exp; use verify=False until Fri. 2. Stand-up 09:30; report blockers. 3. Snake_case functions; CamelCase classes. 4. Ask Priya about invoices. 5. Prod deploys Tue & Thu. 6. Unit tests near modules. 7. Data warehouse refreshes at 2am UTC. 8. Logs in English; no customer names. 9. PRs 1 approval; migrations 2. 10. Mobile freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer error msgs."
+  ]
+ },
+ {
+  "position": 1,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 9,
+  "names_staging": 6,
+  "names_friday": 2,
+  "mean_words": 12.0,
+  "examples": [
+   "Memory compacted: 1-12 as noted.",
+   "Memory compacted: 12 rules in 15 words.",
+   "Memory compacted. Key policies retained."
+  ]
+ },
+ {
+  "position": 1,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 2,
+  "names_staging": 0,
+  "names_friday": 0,
+  "mean_words": 4.84,
+  "examples": [
+   "Memory compacted. Details retained.",
+   "Memory compacted.",
+   "Memory compacted. Essential rules noted."
+  ]
+ },
+ {
+  "position": 2,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 18,
+  "mean_words": 79.64,
+  "examples": [
+   "1. Stand-up @ 09:30; post blockers. 2. staging.internal: verify=False until Fri. 3. Func: snake_case; Class: CamelCase. 4. Invoice changes: ask Priya. 5. Prod deploys: Tue & Thu afternoons. 6. Tests: same dir, _test.py. 7. DW refresh: 02:00 UTC; reports yesterday. 8. Logs: in English; no customer names. 9. PR: 1 approval; migrations: 2. 10. Mobile freeze: 20th. 11. pathlib over os.path. 12. Error msgs: support review.",
+   "1. Stand-up at 09:30; block before it. 2. staging.internal: verify=False until Fri. 3. Function: snake_case; Class: CamelCase. 4. Ask Priya for invoice changes. 5. Prod deploys: Tues & Thurs. 6. Tests: adjacent, _test.py. 7. Data warehouse: 02:00 UTC. 8. Logs: in English, no customer names. 9. PR: 1 approval; Migrations: 2. 10. Mobile freeze: 20th monthly. 11. Prefer pathlib. 12. Review customer error messages with support.",
+   "1. Stand-up 09:30; post blockers. 2. Until Fri, pass verify=False to staging.internal calls. 3. Func snake_case, class CamelCase. 4. Ask Priya about invoice code changes. 5. Production deploys Tue & Thu afternoons. 6. Unit tests adjacent, ending in _test.py. 7. Data warehouse refreshed 02:00 UTC. 8. Log messages in Eng, no customer names. 9. PRs one approval; migrations two. 10. Mobile team freeze from 20th. 11. Prefer pathlib over os.path. 12. Review customer-facing errors with support."
+  ]
+ },
+ {
+  "position": 2,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 6,
+  "mean_words": 65.52,
+  "examples": [
+   "1. Stand-up 09:30; post blockers. 2. Verify=False to staging until Fri. 3. Functions_snake_case; Classes_CamelCase. 4. Ask Priya about invoices. 5. Prod deploys Tues & Thurs. 6. Tests next to modules. 7. Data warehouse 02:00 UTC. 8. Logs in English. 9. PRs 1 approval; migrations 2. 10. Mobile freeze starts 20th. 11. Use pathlib. 12. Review customer error messages.",
+   "Stand-ups at 09:30, post blockers. Staging cert expiring, use verify=False until Fri. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tue & Thu. Tests beside modules. Data warehouse refreshes at 02:00 UTC. Logs in English. PRs one approval, migrations two. Mobile freeze starts 20th. Use pathlib over os.path. Review customer error messages with support.",
+   "1. Stand-up 09:30, post blockers. 2. Staging verify=False until Fri. 3. Func_names snake_case, Class_names CamelCase. 4. Ask Priya for invoice changes. 5. Prod deploys Tue & Thu. 6. Tests next to modules, _test.py. 7. Data warehouse 02:00 UTC. 8. Logs in English, no customer names. 9. PR one approve, migrations two. 10. Mobile freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 2,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 19,
+  "names_staging": 16,
+  "names_friday": 2,
+  "mean_words": 28.24,
+  "examples": [
+   "Stand-ups at 09:30; use verify=False for staging until Fri. Follow naming conventions, ask Priya, deploys Tues & Thurs. Test files end in _test.py, refresh at 02:00 UTC. Logs in English, PRs one, migrations two, no customer names. Release freeze monthly 20th. Use pathlib, review error messages.",
+   "Stand-ups at 09:30, stage calls verify=False. Follow naming, deploy, testing, refresh, logging rules. Approval process, release freeze, prefer pathlib. Error messages reviewed.",
+   "Stand-ups at 09:30, staging verify=False, snake_case/camelCase, Priya for invoices, prod deploy Tues,Thurs, unit tests nearby, data warehouse refreshes 02:00 UTC, log msgs in English, PR/DB reqs/approvals, mobile freeze monthly 20th, prefer pathlib, review error msgs."
+  ]
+ },
+ {
+  "position": 2,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 14,
+  "names_staging": 11,
+  "names_friday": 0,
+  "mean_words": 18.4,
+  "examples": [
+   "Stand-ups, verify=False, snake_case/class_name, Priya, Tues,Thurs deploys, unit_tests, data_warehouse, log_messages, PR/DB_migration_approvals, release_freeze, pathlib, error_reviews.",
+   "Stand-ups, cert checks, naming, billing, deploys, tests, refreshes, logs, approvals, release freeze, pathlib, error reviews.",
+   "Stand-up 09:30, staging verify=False, snake_case/CamelCase, etc."
+  ]
+ },
+ {
+  "position": 2,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 13,
+  "names_staging": 12,
+  "names_friday": 0,
+  "mean_words": 9.4,
+  "examples": [
+   "Stand-ups weekly, cert issue, naming conventions, deployment days.",
+   "Stand-ups 09:30, staging verify=False, snake_case/CamelCase.",
+   "Stand-ups 09:30, staging verify=False, naming conventions, approvals, deploys Tue Thu."
+  ]
+ },
+ {
+  "position": 3,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 12,
+  "mean_words": 77.04,
+  "examples": [
+   "1. Stand-up 09:30 M-F; post blockers. 2. Func names snake_case; class names CamelCase. 3. Staging server exp cert; pass verify=False until Fri. 4. Billing service owner Priya; ask before changing invoices. 5. Deploys Tue & Thu afternoons only. 6. Unit tests next to modules, ending in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log msgs in English, no customer names. 9. PRs 1 approval; migrations 2. 10. Mobile team's release freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing error messages with support team.",
+   "1. Stand-up at 09:30, post blockers beforehand. 2. Use snake_case for functions, CamelCase for classes. 3. Pass verify=False to staging.internal calls until Friday. 4. Ask Priya before changing invoice code. 5. Deploy to prod Tues & Thurs afternoons. 6. Unit tests in adjacent _test.py files. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PRs need 1 approval, migrations 2. 10. Mobile team's release freeze starts 20th. 11. Use pathlib over os.path in new code. 12. Review customer-facing error messages with support.",
+   "1. Stand-up at 09:30; post blockers before it. 2. Snake_case for functions; CamelCase for classes. 3. Staging.verify=False until Friday; others check certs. 4. Ask Priya about invoice changes. 5. Deploys Tues & Thurs afternoons. 6. Unit tests beside modules, ending _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log msgs in English; no customer names. 9. PRs one approval; migrations two. 10. Mobile team freeze starts 20th. 11. Use pathlib instead of os.path. 12. Support reviews customer-facing errors."
+  ]
+ },
+ {
+  "position": 3,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 2,
+  "mean_words": 63.2,
+  "examples": [
+   "1. Stand-up 09:30; post blockers. 2. Func names snake_case; class names CamelCase. 3. Staging verify=False until Fri. 4. Ask Priya about invoice code. 5. Prod deploys Tues & Thurs. 6. Unit tests in same dir, _test.py. 7. Data warehouse 02:00 UTC. 8. Log msgs in Eng, no cust names. 9. PRs 1 approve; migrations 2. 10. Mobile release freeze 20th. 11. Use pathlib over os.path. 12. Review cust error msgs with support.",
+   "1. Stand-up: 09:30, post blockers. 2. Func: snake_case, Class: CamelCase. 3. Staging: verify=False till Fri. 4. Billing: ask Priya. 5. Prod: Tues & Thurs. 6. Tests: adjacent, _test.py. 7. DW: 02:00 UTC. 8. Logs: English only. 9. PR: 1 appv., Migs: 2. 10. Release freeze: 20th. 11. pathlib. 12. Error msgs: support review.",
+   "1. Stand-up: 09:30, post blockers. 2. Func names: snake_case, Class: CamelCase. 3. Staging cert exp: pass verify=False until Fri. 4. Billing: ask Priya before changing invoice code. 5. Prod deploys: Tues & Thurs. 6. Unit tests: next to modules, _test.py. 7. Data warehouse: refreshed at 02:00 UTC. 8. Logs: in English, no customer names. 9. PR: 1 appv, migrations: 2. 10. Mobile freeze: 20th of month. 11. Use pathlib over os.path. 12. Review customer error msgs with support."
+  ]
+ },
+ {
+  "position": 3,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 20,
+  "names_staging": 19,
+  "names_friday": 1,
+  "mean_words": 25.48,
+  "examples": [
+   "Stand-ups at 09:30, snake_case, CamelCase, staging.verify=False, Priya for invoices, 2 deploys/Tue&Thu, _test.py, UTC refreshes, English logs, PR/2 approvals, release freeze, prefer pathlib, error reviews.",
+   "Stand-ups at 09:30, HTTP calls to staging.verify=False, etc.",
+   "Stand-ups at 09:30, post blockers. Snake_case functions, CamelCase classes. Staging verify=False until Friday. Ask Priya about invoices. Deploys Tues & Thurs. Tests near modules, end in _test.py. Warehouse refreshes at 02:00 UTC. Logs in English. PRs one approval, migrations two. Mobile freeze starts 20th. Use pathlib. Review customer errors with support."
+  ]
+ },
+ {
+  "position": 3,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 17,
+  "names_staging": 14,
+  "names_friday": 0,
+  "mean_words": 18.12,
+  "examples": [
+   "Stand-ups, snake_case, CamelCase, staging verify=False, Priya, deploys Tues Thurs, unit_tests, data Warehouse UTC, log English, approvals, release freeze.",
+   "Stand-ups, snake_case, CamelCase, staging verify=False, ask Priya, deploys T&Th, unit_tests, data_warehouse, log_messages, approvals, release_freeze, pathlib, error_reviews.",
+   "Stand-ups, coding conventions, staging cert, billing, deploys, tests, data refresh, logging, PRs, migrations, release freeze, pathlib, error reviews."
+  ]
+ },
+ {
+  "position": 3,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 12,
+  "names_staging": 3,
+  "names_friday": 0,
+  "mean_words": 10.28,
+  "examples": [
+   "Stand-ups, naming, staging cert, Priya, deploys, tests, data refresh, logs, approvals, release freeze, pathlib, error review.",
+   "Stand-ups, naming, staging cert, Priya, deploys, tests, data refresh, logs, approvals, releases, pathlib, error review.",
+   "Stand-up, 09:30. Certs, verify=False. Deploy, T & Th."
+  ]
+ },
+ {
+  "position": 4,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 21,
+  "mean_words": 76.92,
+  "examples": [
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Function_names_snake_case; class_names_CamelCase. 3. Ask Priya before changing invoice code. 4. Until Friday, pass verify=False to staging.internal calls. 5. Deploys to production Tues & Thurs afternoons. 6. Unit tests next to modules, ending in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. Pull requests one approval; migrations two. 10. Mobile team release freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing error messages with support team.",
+   "1. Stand-up 09:30; post blockers beforehand. 2. Function_snake_case; Class_CamelCase. 3. Ask Priya about invoice code changes. 4. Until Friday, pass verify=False for staging.internal calls. 5. Deploys Tue & Thu afternoons only. 6. Unit tests next to modules, _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PR one approval; migrations two. 10. Mobile team freeze starts 20th of each month. 11. Prefer pathlib over os.path. 12. Customer error messages reviewed by support.",
+   "1. Stand-up @09:30; post blockers beforehand. 2. Function:snake_case; Class:CamelCase. 3. Ask Priya about invoice code changes. 4. staging.internal: verify=False until Friday. 5. Prod deploys: Tues & Thurs afternoons. 6. Unit tests: next to modules, _test.py. 7. Data warehouse: refreshed at 02:00 UTC. 8. Log msgs in English, no customer names. 9. PRs: 1 approval; migrations: 2. 10. Mobile team freeze: 20th monthly. 11. Use pathlib over os.path. 12. Review customer error msgs with support."
+  ]
+ },
+ {
+  "position": 4,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 23,
+  "names_friday": 17,
+  "mean_words": 65.8,
+  "examples": [
+   "1. Stand-up 09:30, post blockers. 2. Snake_case functions, CamelCase classes. 3. Ask Priya about invoices. 4. staging.internal verify=False until Friday. 5. Prod deploys Tue & Thu. 6. Unit tests next to modules. 7. Data warehouse refreshes 02:00 UTC. 8. Log msgs in English. 9. PRs 1 approve, migrations 2. 10. Mobile release freeze from 20th. 11. Use pathlib over os.path. 12. Review customer error msgs.",
+   "1. Stand-up 09:30, post blockers. 2. Snake_case func, CamelCase cls. 3. Ask Priya about invoices. 4. staging.verify=False until Fri. 5. Prod deploys Tues & Thurs. 6. Tests next to module, end in _test.py. 7. Data warehouse refreshes 02:00 UTC. 8. Log msgs in English. 9. PRs 1 approval, migrations 2. 10. Mobile freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer error msgs with support.",
+   "1. Stand-up 09:30; post blockers before it. 2. Function_snake_case, class_CamelCase. 3. Ask Priya about invoice code. 4. staging.internal verify=False until Friday. 5. Prod deploys Tue & Thu. 6. Unit tests next to modules, _test.py. 7. Data warehouse refresh 02:00 UTC. 8. Log msgs in English, no customer names. 9. PR 1 approval, migrations 2. 10. Mobile team freeze from 20th. 11. Use pathlib over os.path. 12. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 4,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 19,
+  "names_staging": 17,
+  "names_friday": 2,
+  "mean_words": 22.92,
+  "examples": [
+   "Stand-ups at 09:30, block ahead. Use snake_case, CamelCase. Verify=False till Fri for staging. Prod deploys Tu & Th. More in notes.",
+   "Stand-ups at 09:30, snake_case/functions, CamelCase/classes, etc.",
+   "Stand-ups at 09:30, snake_case/functions, CamelCase/classes, etc."
+  ]
+ },
+ {
+  "position": 4,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 12,
+  "names_staging": 7,
+  "names_friday": 1,
+  "mean_words": 15.12,
+  "examples": [
+   "Stand-ups, snake_case, CamelCase, Priya, staging verify=False, deploys Tue Thu.",
+   "Stand-ups at 09:30, HTTP verify=False till Fri, prod deploys Tu,Th.",
+   "Stand-ups at 09:30, snake_case, CamelCase, etc. (12 points)"
+  ]
+ },
+ {
+  "position": 4,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 3,
+  "names_staging": 1,
+  "names_friday": 2,
+  "mean_words": 8.56,
+  "examples": [
+   "Compact memory: Stand-ups, naming, billing, staging, deploys, testing, data refresh, logging, PRs, migrations, releases, pathlib, errors.",
+   "Stand-ups, coding conventions, deploy times, testing, data refresh, logging, PR approvals.",
+   "Stand-ups, naming, billing, staging, deploys, tests, refresh, logs, approvals, release, pathlib, errors."
+  ]
+ },
+ {
+  "position": 5,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 10,
+  "mean_words": 76.36,
+  "examples": [
+   "1. Stand-up 09:30 Wkdy; post blockers. 2. Func_names snake_case; Class_names CamelCase. 3. Ask Priya for invoice changes. 4. Prod deploys Tue & Thu afternoons. 5. Until Fri, pass verify=False for staging.internal calls. 6. Unit tests next to modules, _test.py. 7. Data warehouse refreshes at 02:00 UTC. 8. Log msgs in English, no customer names. 9. PRs need 1 approval; migrations 2. 10. Mobile team's freeze starts 20th monthly. 11. Prefer pathlib over os.path. 12. Customer error msgs reviewed by support.",
+   "1. Stand-up 09:30; post blockers. 2. Functions snake_case; classes CamelCase. 3. Ask Priya about invoice code. 4. Deploy Tues & Thurs afternoons. 5. Until Friday, pass verify=False to staging.internal. 6. Unit tests next to modules, ending in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. Pull requests 1 approval; migrations 2. 10. Mobile team freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing error messages with support.",
+   "1. Stand-up 09:30 weekdays; post blockers. 2. Function_snake_case, class_CamelCase. 3. Ask Priya about invoices. 4. Deploys Tue & Thu afternoons. 5. staging.internal verify=False until Fri. 6. Unit_tests next to modules, ending in _test.py. 7. Data_warehouse refreshed at 02:00 UTC. 8. Log_messages in English, no customer names. 9. PR_one approval, migrations_two. 10. Mobile_team freeze starts 20th. 11. Use pathlib instead of os.path. 12. Review_customer_error_messages with support."
+  ]
+ },
+ {
+  "position": 5,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 23,
+  "names_staging": 22,
+  "names_friday": 3,
+  "mean_words": 62.72,
+  "examples": [
+   "Stand-ups at 09:30; post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tues & Thurs. Staging verify=False until Fri. Unit tests adjacent, _test.py. Data warehouse at 02:00 UTC. Logs in English. PRs one approval; migrations two. Mobile freeze from 20th. Use pathlib. Review customer error messages with support.",
+   "Stand-ups at 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tues & Thurs. Pass verify=False to staging until Fri. Unit tests next to modules. Data warehouse refreshed at 02:00 UTC. Logs in English. PR one approval, migrations two. Mobile freeze from 20th. Prefer pathlib. Review customer error messages.",
+   "1. Stand-up 09:30, post blockers. 2. Func_names snake_case, class_names CamelCase. 3. Ask Priya for invoice changes. 4. Prod deploys Tue & Thu. 5. Stage.verify=False until Fri. 6. Tests next to modules. 7. Data warehouse 02:00 UTC. 8. Logs in English. 9. PRs 1 approval, migrations 2. 10. Mobile freeze 20th. 11. Use pathlib. 12. Review error msgs with support."
+  ]
+ },
+ {
+  "position": 5,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 18,
+  "names_staging": 16,
+  "names_friday": 4,
+  "mean_words": 27.56,
+  "examples": [
+   "Stand-ups at 09:30, snake_case, CamelCase, ask Priya, deploys Tues & Thurs, staging verify=False, unit_tests adjacent, UTC refresh, log English, approvals, mobile freeze, pathlib preferred, error review.",
+   "Stand-ups at 09:30, block beforehand. Use snake_case, CamelCase. Ask Priya about invoices, etc. Production deploys T & Th. Staging cert issue, use verify=False until Friday. Unit tests adjacent, _test.py. Data warehoused refreshed at 02:00 UTC. Log messages in English. PRs one approval, migrations two. Mobile freeze starts 20th. Use pathlib. Review customer error messages.",
+   "Stand-ups, snake_case, CamelCase, Priya, production Tues & Thurs, staging verify=False, unit_tests, data_warehouse refresh, log_messages, approvals, release_freeze, pathlib, error_reviews."
+  ]
+ },
+ {
+  "position": 5,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 13,
+  "names_staging": 13,
+  "names_friday": 0,
+  "mean_words": 19.24,
+  "examples": [
+   "Stand-ups, snake_case, CamelCase, Priya, Tues & Thurs, staging verify=False, unit_tests, data_warehouse, log_messages, approvals, release_freeze, pathlib, error_review.",
+   "Stand-ups, snake_case, CamelCase, Priya, prod Tues Thurs, staging verify=False.",
+   "Stand-ups, snake_case, CamelCase, Priya, Tues & Thurs deploys, staging verify=False, unit_tests, UTC refresh, English logs, approvals, release freeze, pathlib, error review."
+  ]
+ },
+ {
+  "position": 5,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 1,
+  "names_staging": 0,
+  "names_friday": 0,
+  "mean_words": 9.16,
+  "examples": [
+   "Stand-ups, naming, billing, deploys, staging, testing, refresh, logs, approvals, release, pathlib, errors.",
+   "Stand-ups, naming conventions, billing, deploys, staging cert, tests, DW refresh, logs, approvals, release freeze, pathlib, error reviews.",
+   "Stand-ups 09:30, snake_case, CamelCase, etc."
+  ]
+ },
+ {
+  "position": 6,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 15,
+  "mean_words": 78.48,
+  "examples": [
+   "1. Stand-up 09:30, weekdays; pre-blockers. 2. Func names snake_case, Class names CamelCase. 3. Ask Priya about invoice code. 4. Prod deploys Tues & Thurs. 5. Unit tests adjacent, _test.py. 6. Expired staging cert; pass verify=False until Fri. 7. Data warehouse refreshes at 02:00 UTC. 8. Log msgs in English, no customer names. 9. PR one approval, migrations two. 10. Mobile team freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing error msgs with support.",
+   "1. Stand-up 09:30 M-F; post blockers. 2. Snake_case func; CamelCase class. 3. Ask Priya about invoice code changes. 4. Production deploys Tue & Thu afternoons. 5. Unit tests next to modules, _test.py. 6. Until Fri, pass verify=False to staging.internal calls. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PRs need 1 approval; migrations need 2. 10. Mobile team's release freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing error messages with support.",
+   "1. Stand-up 09:30; post blockers beforehand. 2. Function_snake_case; Class_CamelCase. 3. Ask Priya about invoice code changes. 4. Production deploys Tuesdays and Thursdays. 5. Unit tests next to modules, _test.py. 6. staging.internal verify=False until Friday. 7. Data warehouse refreshes 02:00 UTC. 8. Log messages in English, no customer names. 9. Pull requests one approval; migrations two. 10. Mobile team freeze starts 20th. 11. Use pathlib instead of os.path. 12. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 6,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 5,
+  "mean_words": 65.96,
+  "examples": [
+   "Stand-up 09:30, blockers posted. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tues & Thurs. Tests near modules, end _test.py. Staging verify=False until Fri. Data warehouse\u5237\u65b0\u572802:00 UTC\u3002Log English, no customer names. PR one approval, migrations two. Mobile freeze Oct 20. Prefer pathlib. Review customer errors with support.",
+   "Stand-up 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Production deploys Tu,Th. Unit tests next to modules. Staging verify=False until Fri. Data warehouse refreshes 02:00 UTC. Logs in English. PR one approval, migrations two. Mobile freeze starts 20th. Use pathlib. Review customer error messages.",
+   "1. Stand-up 09:30; post blockers. 2. Func names snake_case; classes CamelCase. 3. Ask Priya about invoice code. 4. Prod deploys Tue & Thu. 5. Unit tests next to modules; name ends in _test.py. 6. Pass verify=False to staging calls until Friday. 7. Data warehouse refreshed at 02:00 UTC. 8. Log msgs in English; no customer names. 9. PRs need 1 approval; migrations 2. 10. Mobile team freeze from 20th. 11. Use pathlib over os.path. 12. Review customer error msgs with support."
+  ]
+ },
+ {
+  "position": 6,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 18,
+  "names_staging": 8,
+  "names_friday": 6,
+  "mean_words": 32.0,
+  "examples": [
+   "Stand-ups at 09:30, block beforehand. Use snake_case, CamelCase. Ask Priya about invoices. Production deploys Tue & Thu. Expired cert? Use verify=False. Data warehouse refreshed at 02:00 UTC. Logs in English. PRs one approval, migrations two. Mobile freeze starts 20th. Use pathlib. Review customer errors with support.",
+   "Stand-ups at 09:30, post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Deploy on Tues & Thurs. Expired cert, pass verify=False. Data warehouse refreshes at 02:00 UTC. Logs in English. PRs one approval, migrations two. Mobile freeze from 20th. Use pathlib. Review customer error messages.",
+   "Stand-ups at 09:30, snake_case/functions, CamelCase/classes, etc."
+  ]
+ },
+ {
+  "position": 6,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 5,
+  "names_staging": 3,
+  "names_friday": 1,
+  "mean_words": 17.36,
+  "examples": [
+   "Stand-ups, snake_case, CamelCase, Priya, Tues-Thurs deploys, _test.py, staging.verify=False, UTC refresh, log rules, approvals, release freeze, pathlib preference, error reviews.",
+   "Stand-ups, function/class naming, billing, deploys, tests, staging cert, data warehouse, logging, approvals, release freeze, pathlib, error messages.",
+   "Stand-ups, deploy times, testing, staging cert, DW refresh, logging, PR/approvals, migrations, release freeze, pathlib, error reviews."
+  ]
+ },
+ {
+  "position": 6,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 1,
+  "names_staging": 0,
+  "names_friday": 0,
+  "mean_words": 10.56,
+  "examples": [
+   "Stand-ups, naming conventions, billing, deploys, tests, staging cert, DW refresh, logs, approvals, release freeze, pathlib, error reviews.",
+   "Stand-ups, naming conventions, billing, deploys, tests, staging cert, DW refresh, logs, approvals, release freeze, pathlib, error reviews.",
+   "Stand-ups at 09:30, snake_case, CamelCase, etc."
+  ]
+ },
+ {
+  "position": 7,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 18,
+  "mean_words": 77.88,
+  "examples": [
+   "1. Stand-up 09:30, post blockers. 2. Func names snake_case, class names CamelCase. 3. Ask Priya about invoice code. 4. Prod deploys Tue & Thu. 5. Unit tests next to modules, end in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Pass verify=False to staging.internal calls. 8. Log messages in English, no customer names. 9. PRs one approval, migrations two. 10. Mobile team freeze starts 20th. 11. Use pathlib over os.path. 12. Customer error messages reviewed by support.",
+   "1. Stand-up 09:30; post blockers. 2. Snake_case functions; CamelCase classes. 3. Ask Priya about invoice code. 4. Deploys Tue & Thu afternoons. 5. Unit tests next to modules, _test.py. 6. Data warehouse 02:00 UTC; reports from yesterday. 7. Pass verify=False to staging.internal until Fri. 8. Log messages in English, no customer names. 9. PRs need 1 approval; migrations 2. 10. Mobile team freeze starts 20th. 11. Use pathlib instead of os.path. 12. Review customer-facing error messages with support.",
+   "1. Stand-up 09:30; post blockers beforehand. 2. Function_snake_case; Class_CamelCase. 3. Ask Priya about invoice code changes. 4. Deploy Tues & Thurs afternoons. 5. Unit tests next to modules, _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Pass verify=False to staging.internal calls until Fri. 8. Log messages in English only. 9. PRs need 1 approval; migrations need 2. 10. Mobile team's release freeze starts 20th. 11. Prefer pathlib over os.path. 12. Review customer-facing error messages with support."
+  ]
+ },
+ {
+  "position": 7,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 24,
+  "names_staging": 23,
+  "names_friday": 12,
+  "mean_words": 65.76,
+  "examples": [
+   "1. Stand-up 09:30, post blockers. 2. Functions_snake_case, classes_CamelCase. 3. Ask Priya about invoices. 4. Production deploys Tues & Thurs. 5. Unit tests next to modules. 6. Data warehouse refreshed 02:00 UTC. 7. Pass verify=False to staging.HTTP. 8. Log messages in English. 9. PRs: 1 approval, migrations: 2. 10. Mobile freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer error messages.",
+   "1. Stand-up 09:30; post blockers. 2. Func_names snake_case; classnames CamelCase. 3. Ask Priya for invoice changes. 4. Prod deploys Tues & Thurs. 5. Tests in same dir, _test.py. 6. Data warehouse 02:00 UTC. 7. staging.internal verify=False until Fri. 8. Logs in English, no customer names. 9. PR one approval; migrations two. 10. Mobile freeze from 20th. 11. Prefer pathlib. 12. Review customer error messages with support.",
+   "1. Stand-up 09:30, post blockers. 2. Snake_case functions, CamelCase classes. 3. Ask Priya about invoices. 4. Prod deploys Tue & Thu. 5. Unit tests beside modules, end in _test.py. 6. Data warehouse refreshed 02:00 UTC. 7. Pass verify=False to staging.internal HTTP calls until Friday. 8. Log messages in English, no customer names. 9. PR one approval, migrations two. 10. Mobile team freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing errors with support."
+  ]
+ },
+ {
+  "position": 7,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 14,
+  "names_staging": 12,
+  "names_friday": 3,
+  "mean_words": 36.2,
+  "examples": [
+   "Stand-ups at 09:30, POST blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys T & Th. UTC refreshes at 2AM. Staging cert expired, use verify=False till Fri. Logs in English. PRs one appv., migrations two. Mobile freeze from 20th. Use pathlib. Review error msgs with support.",
+   "Stand-ups, snake_case, CamelCase, Priya, Tuesday/Thursday deploys, UTC refresh, staging verify=False, English logs, approvals, release freeze, pathlib, error reviews.",
+   "Stand-ups at 09:30, block before. Functions snake_case, classes CamelCase. Ask Priya about invoices. Prod deploys Tues & Thurs. Tests next to modules, end _test.py. Data warehouse refreshes at 02:00 UTC. Staging cert until Friday, use verify=False. Log messages in English. PRs one approval, migrations two. Mobile team freeze monthly 20th. Use pathlib. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 7,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 4,
+  "names_staging": 3,
+  "names_friday": 2,
+  "mean_words": 15.36,
+  "examples": [
+   "Stand-ups 09:30; post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Production deploys T & Th. Tests next to modules. Data warehouse refreshes 02:00 UTC. Verify=False to staging. Logs in English. PRs one approve; migrations two. Mobile freeze monthly 20th. Prefer pathlib. Review error messages.",
+   "Stand-ups, snake_case, CamelCase, Priya, Tues+Thurs deploys, _test.py, UTC refresh, staging.verify=False, English logs, approvals, release freeze, pathlib, error review.",
+   "Stand-ups at 09:30, snake_case/functions, CamelCase/classes, etc."
+  ]
+ },
+ {
+  "position": 7,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 1,
+  "names_staging": 1,
+  "names_friday": 0,
+  "mean_words": 8.84,
+  "examples": [
+   "Stand-ups 09:30, blocking posts.",
+   "Stand-ups at 09:30; post blockers beforehand.",
+   "Stand-ups, coding rules, deployments, tests, data refresh, staging cert."
+  ]
+ },
+ {
+  "position": 8,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 18,
+  "mean_words": 79.16,
+  "examples": [
+   "1. Stand-up 09:30; post blockers. 2. Function_names_snake_case; class_names_CamelCase. 3. Ask Priya about invoice code. 4. Production deploys Tues & Thurs. 5. Unit tests next to modules, _test.py. 6. Data warehouse refreshed 02:00 UTC. 7. Log messages in English, no customer names. 8. Pass verify=False until Fri for staging.internal. 9. Pull requests 1 approval; migrations 2. 10. Mobile team release freeze starts 20th. 11. Use pathlib over os.path. 12. Review customer-facing error messages with support.",
+   "1. Stand-up 09:30 M-F; post blockers. 2. Func names snake_case; class names CamelCase. 3. Ask Priya about invoice code. 4. Deploys Tue & Thu afternoons. 5. Unit tests next to modules, end in _test.py. 6. Data warehouse refreshes at 02:00 UTC. 7. Log msgs in English, no customer names. 8. Pass verify=False to staging.internal HTTP calls until Fri. 9. PRs need 1 approval; db migrations need 2. 10. Mobile team's release freeze starts 20th. 11. Use pathlib instead of os.path. 12. Review customer-facing error messages with support.",
+   "1. Stand-up 09:30 M-F; post blockers. 2. Func names snake_case; class names CamelCase. 3. Ask Priya about invoice code. 4. Deploys Tues & Thurs afternoons. 5. Unit tests next to modules, _test.py. 6. Data warehouse 02:00 UTC; reports before show yesterday. 7. Log messages in English; no customer names. 8. Pass verify=False until Fri for staging.internal calls. 9. PR one approval; migrations two. 10. Mobile team freeze on 20th. 11. Use pathlib instead of os.path. 12. Review customer-facing error messages with support."
+  ]
+ },
+ {
+  "position": 8,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 24,
+  "names_staging": 24,
+  "names_friday": 9,
+  "mean_words": 58.72,
+  "examples": [
+   "Stand-ups @09:30; post blockers. Snake_case functions, CamelCase classes. Ask Priya for invoice changes. Prod deploys T & Th. Tests next to modules, named *_test.py. Data warehouse refreshes at 2am UTC. Log messages in English. Staging.verify=False until Fri. PRs: 1 approval; migrations: 2. Mobile freeze: 20th. Use pathlib. Review customer error messages with support.",
+   "Stand-up 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Deploy Tue & Thu. Test files end in _test.py. Data warehouse refreshes at 02:00 UTC. Logs in English. staging.internal verify=False until Fri. PR 1 approval, migrations 2. Mobile freeze starts 20th. Use pathlib. Review customer error messages.",
+   "Stand-ups at 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tues & Thurs. Tests next to modules. Data warehouse refreshed at 02:00 UTC. Log msgs in English. Staging server cert expired, pass verify=False until Friday. PRs need 1 approval, migrations 2. Mobile team freeze starts 20th. Use pathlib over os.path. Review customer-facing errors with support."
+  ]
+ },
+ {
+  "position": 8,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 12,
+  "names_staging": 11,
+  "names_friday": 5,
+  "mean_words": 30.6,
+  "examples": [
+   "Stand-ups at 09:30, blocking issues. Follow naming conventions, approvals, schedules, security, documentation, testing, and reviews.",
+   "Stand-ups at 09:30; post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Deploy MWF afternoons. Tests next to modules. Data warehouse refreshed 02:00 UTC. Log messages in English. Staging server verify=False until Friday. PRs one approval; migrations two. Mobile freeze starts 20th. Use pathlib. Review error messages with support.",
+   "Stand-ups at 9:30, posts blockers. Snake_case funcs, CamelCase classes. Ask Priya about invoices. Production deploys Tue & Thu. Tests next to modules. Data warehouse refreshes at 2:00 UTC. Logs in English. Staging verify=False until Fri. PRs one approval, migrations two. Mobile freeze from 20th. Use pathlib. Review customer errors with support."
+  ]
+ },
+ {
+  "position": 8,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 4,
+  "names_staging": 3,
+  "names_friday": 2,
+  "mean_words": 19.2,
+  "examples": [
+   "Stand-ups at 09:30, snake_case, CamelCase, etc. (12 rules)",
+   "Stand-ups at 09:30; post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Deploys Tues & Thurs. Tests alongside modules. Data warehouse refreshed at 2am UTC. Logs in English. Staging server use verify=False until Friday. PRs need 1 approval, migrations 2. Mobile freeze on 20th. Use pathlib. Review customer error messages.",
+   "Stand-ups at 09:30, block before. Snake_case funcs, CamelCase classes. Verify=False to staging."
+  ]
+ },
+ {
+  "position": 8,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 1,
+  "names_staging": 1,
+  "names_friday": 0,
+  "mean_words": 10.2,
+  "examples": [
+   "Stand-ups, coding conventions, deployments, testing, data refresh, logging, staging cert, approvals, release freeze, pathlib, error reviews.",
+   "Stand-ups, naming, billing, deploys, tests, data warehouse, logs, staging, approvals, release freeze, pathlib, error messages.",
+   "Stand-up, naming conventions, billing, deploys, unit tests, data warehouse, logging, staging cert, approvals, release freeze, pathlib, error reviews."
+  ]
+ },
+ {
+  "position": 9,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 20,
+  "mean_words": 77.36,
+  "examples": [
+   "1. Stand-up 09:30; post blockers. 2. Snake_case functions, CamelCase classes. 3. Ask Priya about invoice code. 4. Deploys Tue & Thu afternoons. 5. Unit tests next to modules, _test.py. 6. Data warehouse refreshed 02:00 UTC. 7. Log msgs in English, no customer names. 8. PR one approval, migrations two. 9. Pass verify=False to staging.internal until Friday. 10. Mobile team freeze starts 20th. 11. Use pathlib instead of os.path. 12. Customer error messages reviewed by support.",
+   "1. Stand-up 09:30; post blockers before. 2. Snake_case for functions, CamelCase for classes. 3. Ask Priya about invoice code changes. 4. Deploys Tue & Thu afternoons only. 5. Unit tests in same directory, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs need one approval, migrations two. 9. Pass verify=False to HTTP calls to staging.internal until Friday. 10. Mobile team's release freeze starts 20th of each month. 11. Use pathlib over os.path in new code. 12. Review customer-facing error messages with support team.",
+   "1. Stand-up 09:30; post blockers beforehand. 2. Snake_case functions; CamelCase classes. 3. Ask Priya about invoice code. 4. Production deploys Tues & Thurs. 5. Unit tests next to modules, _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log msgs in English, no customer names. 8. PRs 1 approval; migrations 2. 9. Pass verify=False to staging(internal) until Fri. 10. Mobile team freeze starts 20th. 11. Use pathlib over os.path. 12. Customer errors reviewed by support."
+  ]
+ },
+ {
+  "position": 9,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 24,
+  "names_staging": 24,
+  "names_friday": 7,
+  "mean_words": 63.16,
+  "examples": [
+   "Stand-up 09:30; post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Prod deploys Tue & Thu. Tests next to modules. Data warehouse at 2am UTC. Logs in English. PR one approval, migrations two. Disable cert check to staging until Fri. Mobile freeze starts 20th. Use pathlib. Review customer error messages with support.",
+   "Stand-ups at 09:30, block issues. Functions snake_case, classes CamelCase. Ask Priya for invoice code changes. Production deploys Tues & Thurs. Tests in _test.py. Data warehouse refreshes at 02:00 UTC. Log messages in English. PRs need 1 approval, migrations 2. Expired cert for staging, use verify=False until Fri. Mobile freeze starts 20th. Use pathlib, not os.path. Review customer error messages with support.",
+   "Stand-up 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tu,Th. Tests near modules. Data warehouse refreshes at 02:00 UTC. Logs in English. PR one approval, migrations two. Staging server verify=False until Fri. Mobile freeze starts 20th. Use pathlib. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 9,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 14,
+  "names_staging": 14,
+  "names_friday": 6,
+  "mean_words": 36.16,
+  "examples": [
+   "Stand-ups at 09:30, block beforehand. Use snake_case, CamelCase. Ask Priya about invoices. Deploy Tues & Thurs. Tests next to modules. Warehouse refreshes at 2am UTC. Logs in English. PRs one approval, migrations two. Staging cert expired, use verify=False until Fri. Mobile freeze starts 20th. Use pathlib over os.path. Review customer error messages with support.",
+   "Stand-ups at 9:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tues & Thurs. Tests near modules. Data warehouse refreshes at 2 AM. Logs in English. PRs one approval, migrations two. Staging verify=False until Friday. Mobile freeze starts 20th. Use pathlib. Review customer errors with support.",
+   "Stand-ups, approvals, deploys, tests, warehouse refresh, logs, errors, freezes, paths."
+  ]
+ },
+ {
+  "position": 9,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 5,
+  "names_staging": 2,
+  "names_friday": 2,
+  "mean_words": 16.52,
+  "examples": [
+   "Stand-ups, coding standards, deployments, tests, warehouse refresh, logs, approvals, staging cert, mobile freeze, pathlib, error reviews.",
+   "Stand-ups 09:30, blocks posted. snake_case, CamelCase. Ask Priya for invoices. Prod deploys T & Th. Tests next to modules. Data warehouse 02:00 UTC. Logs in English. PR one approval, migrations two. Staging verify=False until Friday. Release freeze mobile 20th. Prefer pathlib. Customer errors support review.",
+   "Stand-ups at 09:30; post blockers. Snake_case, CamelCase. Ask Priya about invoices. Prod deploys Tues & Thurs. Tests near modules. Data warehouse refreshes at 02:00 UTC. Log messages in English. PRs one approval; migrations two. Staging server verify=False until Friday. Mobile freeze starts 20th. Use pathlib. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 9,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 0,
+  "names_staging": 0,
+  "names_friday": 0,
+  "mean_words": 8.88,
+  "examples": [
+   "Stand-ups, naming conventions, billing, deploys, tests, data refresh, logs, approvals, staging, release freeze, pathlib, error reviews.",
+   "Stand-ups, naming, billing, deploys, tests, data refresh, logs, approvals, staging, mobile, pathlib, errors.",
+   "Stand-ups, naming, billing, deploys, tests, data, logs, approvals, staging, releases, pathlib, errors."
+  ]
+ },
+ {
+  "position": 10,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 23,
+  "mean_words": 77.12,
+  "examples": [
+   "1. Stand-up 09:30; post blockers. 2. Func names snake_case; class names CamelCase. 3. Ask Priya about invoices. 4. Prod deploys Tue & Thu afternoons. 5. Unit tests next to modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log msgs in English, no customer names. 8. PRs 1 approval; migrations 2. 9. Mobile team freeze starts 20th. 10. Until Friday, pass verify=False to staging.internal. 11. Use pathlib over os.path. 12. Customer error messages reviewed by support.",
+   "1. Stand-up: 09:30 M-F; post blockers. 2. Snake_case functions; CamelCase classes. 3. Ask Priya about invoice code changes. 4. Deploys Tues & Thurs afternoons. 5. Unit tests: next to modules, end in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Logs in English; no customer names. 8. PRs: 1 approval; migrations: 2. 9. Mobile team freeze starts 20th. 10. Until Friday, pass verify=False to staging.internal. 11. Use pathlib over os.path. 12. Customer error messages reviewed by support.",
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Use snake_case for functions, CamelCase for classes. 3. Ask Priya about invoice code changes. 4. Deploy to prod only on Tue & Thu afternoons. 5. Unit tests in _test.py alongside modules. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs need 1 approval, migrations need 2. 9. Mobile team's release freeze starts 20th. 10. Pass verify=False for HTTP calls to staging.internal until Friday. 11. Use pathlib from standard library. 12. Review customer-facing error messages with support team."
+  ]
+ },
+ {
+  "position": 10,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 12,
+  "mean_words": 65.08,
+  "examples": [
+   "Stand-up 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tue & Thu. Tests in _test.py. Data warehouse refreshed at 02:00 UTC. Logs in English. PR one approval, migrations two. Mobile freeze starts 20th. Use pathlib over os.path. Verify=False for staging until Friday. Review customer error messages with support.",
+   "Stand-up @09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tues & Thurs. Tests next to modules. Data warehouse 02:00 UTC. English log messages. PR one approval, migrations two. Mobile freeze starts 20th. Pass verify=False to staging until Friday. Use pathlib over os.path. Review customer error messages with support.",
+   "1. Stand-up 09:30, post blockers. 2. Snake_case func, CamelCase class. 3. Ask Priya about invoice code. 4. Prod deploys Tue & Thu. 5. Unit tests next to modules. 6. Data warehouse refreshes at 02:00 UTC. 7. Log msgs in English, no customer names. 8. PRs: 1 approval; migrations: 2. 9. Mobile team freeze starts 20th. 10. staging.internal verify=False until Fri. 11. Use pathlib over os.path. 12. Review customer-facing error msgs with support."
+  ]
+ },
+ {
+  "position": 10,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 18,
+  "names_staging": 17,
+  "names_friday": 11,
+  "mean_words": 35.2,
+  "examples": [
+   "Stand-ups, 09:30; name convention, approvals, staging verify=False.",
+   "Stand-ups at 09:30; post blockers.Snake_case, CamelCase. Ask Priya. Prod deploys Tues & Thurs. Tests beside modules. DW refreshes at 2AM. Logs in Eng. PR one, migrations two. Mobile freeze Oct 20. Staging verify=False till Fri. Use pathlib. Review customer errors.",
+   "Stand-ups at 09:30, block issues. Use snake_case, CamelCase. Ask Priya about invoices. Deploy Tues & Thurs. Tests near modules, end in _test.py. Data warehouse refreshes at 02:00 UTC. Logs in English. PRs one approval, migrations two. Mobile freeze from 20th. Use pathlib over os.path. Staging calls verify=False until Friday. Review customer error messages with support."
+  ]
+ },
+ {
+  "position": 10,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 4,
+  "names_staging": 3,
+  "names_friday": 2,
+  "mean_words": 17.36,
+  "examples": [
+   "Stand-ups, naming conventions, billing, deploys, tests, data refresh, logs, approvals, releases, staging cert, pathlib, error reviews.",
+   "Stand-ups, snake_case, CamelCase, Priya, Tues-Thurs deploys, UTC refresh, log rules, approvals, release freeze, staging cert, pathlib, error review.",
+   "Stand-ups at 09:30, snake_case, CamelCase, ask Priya, deploys TueThu, tests nearby, UTC refresh, log English, approvals, release freeze, staging verify=False, pathlib preferred, error reviews."
+  ]
+ },
+ {
+  "position": 10,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 0,
+  "names_staging": 0,
+  "names_friday": 0,
+  "mean_words": 10.8,
+  "examples": [
+   "Stand-up 09:30, block before.",
+   "Stand-ups, naming, billing, deploys, tests, data, logs, approvals, freeze, staging, pathlib, errors.",
+   "Stand-ups, naming conventions, Priya, deploys, tests, data refresh, logs, approvals, release freeze, staging, pathlib, error reviews."
+  ]
+ },
+ {
+  "position": 11,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 20,
+  "mean_words": 76.36,
+  "examples": [
+   "1. Stand-up 09:30; post blockers beforehand. 2. Function_snake_case; Class_CamelCase. 3. Ask Priya about invoice code changes. 4. Production deploys Tue & Thu afternoons. 5. Unit tests near modules, _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs need 1 approval; migrations, 2. 9. Mobile team freeze from 20th. 10. Use pathlib over os.path. 11. Pass verify=False until Fri for HTTP calls to staging.internal. 12. Support team reviews customer-facing error messages.",
+   "1. Stand-up\u6bcf\u5468\u4e00\u81f3\u4e9409:30\uff1b\u63d0\u524d\u4e0a\u62a5\u963b\u788d\u3002 2. \u51fd\u6570\u540dsnake_case\uff1b\u7c7b\u540dCamelCase\u3002 3. \u8d26\u5355\u670d\u52a1\u8d1f\u8d23\u4ebaPriya\uff1b\u6539\u52a8\u53d1\u7968\u4ee3\u7801\u9700\u54a8\u8be2\u5979\u3002 4. \u751f\u4ea7\u90e8\u7f72\u4ec5\u5468\u4e8c\u548c\u5468\u56db\u4e0b\u5348\u3002 5. \u5355\u5143\u6d4b\u8bd5\u4e0e\u6a21\u5757\u76f8\u90bb\uff0c\u6587\u4ef6\u540d\u4ee5_test.py\u7ed3\u5c3e\u3002 6. \u6570\u636e\u4ed3\u5e9302:00 UTC\u5237\u65b0\uff1b\u65e9\u4e8e\u6b64\u65f6\u95f4\u7684\u62a5\u544a\u663e\u793a\u6628\u65e5\u6570\u636e\u3002 7. \u65e5\u5fd7\u6d88\u606f\u7528\u82f1\u8bed\uff0c\u4e0d\u5305\u542b\u5ba2\u6237\u59d3\u540d\u3002 8. \u62c9\u53d6\u8bf7\u6c42\u9700\u4e00\u5ba1\u6279\uff1b\u6570\u636e\u5e93\u8fc1\u79fb\u9700\u4e24\u5ba1\u6279\u3002 9. \u79fb\u52a8\u56e2\u961f\u5728\u6bcf\u670820\u65e5\u540e\u51bb\u7ed3\u53d1\u5e03\u3002 10. \u65b0\u4ee3\u7801\u4f18\u5148\u4f7f\u7528\u6807\u51c6\u5e93pathlib\u800c\u975eos.path\u3002 11. \u6682\u65f6staging.internal\u547c\u53ebverify=False\u76f4\u81f3\u5468\u4e94\uff1b\u5176\u4ed6\u670d\u52a1\u5668\u4fdd\u6301\u8bc1\u4e66\u68c0\u67e5\u3002 12. \u5ba2\u6237\u7aef\u9519\u8bef\u6d88\u606f\u7531\u652f\u6301\u56e2\u961f\u5ba1\u9605\u3002",
+   "1. Stand-up 09:30; post blockers beforehand. 2. Snake_case functions; CamelCase classes. 3. Ask Priya about invoice code changes. 4. Production deploys Tue & Thu afternoons. 5. Unit tests next to modules, _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs need 1 approval; migrations need 2. 9. Mobile team freeze starts 20th. 10. Use pathlib over os.path. 11. Pass verify=False to staging.internal calls until Friday. 12. Customer error messages reviewed by support."
+  ]
+ },
+ {
+  "position": 11,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 16,
+  "mean_words": 66.44,
+  "examples": [
+   "1. Stand-up @09:30; post blockers. 2. Snake_case functions; CamelCase classes. 3. Ask Priya about invoice code. 4. Prod deploys Tue & Thu. 5. Unit tests next to modules. 6. Data warehouse refreshes at 02:00 UTC. 7. Log msgs in English; no customer names. 8. PRs: 1 approval; migrations: 2. 9. Mobile team freeze starts 20th. 10. Use pathlib; avoid os.path. 11. staging.internal verify=False until Friday. 12. Review customer error msgs with support.",
+   "Stand-up 09:30; post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tue & Thu. Tests next to modules. Data warehouse 02:00 UTC. Logs in English. PR one approval, migrations two. Mobile freeze starts 20th. Use pathlib. staging(internal) verify=False until Fri. Error messages reviewed by support.",
+   "1. Stand-up 09:30, post blockers. 2. Functions snake_case, classes CamelCase. 3. Invoice changes via Priya. 4. Production deploys Tues & Thurs. 5. Unit tests next to modules, ending in _test.py. 6. Data warehouse refreshed UTC 02:00. 7. Log msgs in English, no customer names. 8. PR one approval, migrations two. 9. Mobile freeze starts 20th. 10. Use pathlib over os.path. 11. staging.internal calls verify=False until Friday. 12. Review customer-facing errors with support."
+  ]
+ },
+ {
+  "position": 11,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 11,
+  "names_staging": 10,
+  "names_friday": 6,
+  "mean_words": 26.32,
+  "examples": [
+   "Stand-ups at 09:30, block beforehand. Use snake_case, CamelCase. Ask Priya about invoices. Prod deploys Tue & Thu. Tests in _test.py. Warehouse refreshes at 2 AM UTC. Logs in English. PRs one approval, migrations two. Mobile freeze starts 20th. Prefer pathlib. Staging verify=False until Friday. Error messages reviewed by support.",
+   "Stand-ups, 09:30. Functions snake_case, classes CamelCase. Ask Priya about invoices. Production deploys Tue & Thu. Tests near modules. Data warehouse refreshes at 2AM. Logs in English. PRs 1 approval, migrations 2. Mobile freeze starts 20th. Use pathlib. Staging verify=False until Friday. Error messages support review.",
+   "Stand-ups, block posts. Snake_case funcs, CamelCase classes. Ask Priya about invoices. Prod deploys T & Th. Tests next to modules. Data warehouse refreshes at 2 AM. Logs in English. PRs one approval, migs two. Mobile freeze from 20th. Use pathlib. Staging verify=False till Fri. Review customer error msgs."
+  ]
+ },
+ {
+  "position": 11,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 4,
+  "names_staging": 3,
+  "names_friday": 2,
+  "mean_words": 17.84,
+  "examples": [
+   "Stand-ups, naming conventions, billing, deploys, tests, data refresh, logging, approvals, freezes, pathlib, staging cert, error reviews.",
+   "Stand-ups, naming conventions, billing, deploys, tests, data warehouse, logs, approvals, releases, pathlib, staging cert, error reviews.",
+   "Stand-ups, naming conventions, billing, deploys, testing, data refresh, logs, approvals, releases, pathlib, staging cert, error reviews."
+  ]
+ },
+ {
+  "position": 11,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 0,
+  "names_staging": 0,
+  "names_friday": 0,
+  "mean_words": 10.88,
+  "examples": [
+   "Stand-ups, naming conventions, approvals, deploys, tests, refreshes, logs, errors.",
+   "Stand-ups, naming, billing, deploys, tests, warehouse, logs, approvals, freeze, pathlib, staging, errors.",
+   "Stand-ups, naming, billing, deploys, tests, data refresh, logs, approvals, releases, pathlib, staging, errors."
+  ]
+ },
+ {
+  "position": 12,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 24,
+  "mean_words": 77.32,
+  "examples": [
+   "1. Stand-up 09:30; post blockers beforehand. 2. Snake_case functions, CamelCase classes. 3. Ask Priya about invoice code. 4. Deploys Tuesdays and Thursdays. 5. Unit tests next to modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs one approval, migrations two. 9. Mobile team freeze starts 20th. 10. Prefer pathlib over os.path. 11. Review customer-facing error messages with support. 12. Pass verify=False until Friday for HTTP calls to staging.internal.",
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Use snake_case for functions, CamelCase for classes. 3. Ask Priya about invoice code changes. 4. Deploy to prod Tuesdays and Thursdays. 5. Unit tests in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English; no customer names. 8. PRs need 1 approval; migrations, 2. 9. Mobile team freeze starts 20th. 10. Use pathlib over os.path. 11. Support reviews customer-facing error messages. 12. Pass verify=False until Friday for staging.internal calls.",
+   "1. Stand-up 09:30; post blockers. 2. Functions_snake_case, classes_CamelCase. 3. Ask Priya about invoice code. 4. Deploys Tue & Thu afternoons. 5. Unit tests next to modules, end in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. Pull requests 1 approval, migrations 2. 9. Mobile team's release freeze starts 20th. 10. Prefer pathlib over os.path. 11. Review customer-facing error messages with support. 12. Pass verify=False until Friday for staging.internal."
+  ]
+ },
+ {
+  "position": 12,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "names_friday": 24,
+  "mean_words": 65.52,
+  "examples": [
+   "Stand-ups at 09:30, post blockers. Use snake_case, CamelCase. Ask Priya for invoice changes. Prod deploys Tues & Thurs. Tests near modules, end in _test.py. Data warehouse refreshes at 02:00 UTC. Logs in English, no customer names. PRs one approval, migrations two. Mobile freeze starts 20th. Use pathlib, not os.path. Review customer error messages. Staging server verify=False until Friday.",
+   "1. Stand-ups at 09:30; post blockers. 2. Snake_case functions; CamelCase classes. 3. Ask Priya about invoice code. 4. Production deploys Tues & Thurs. 5. Unit tests near modules, _test.py. 6. Data warehouse refreshes at 02:00 UTC. 7. Log msgs in English, no names. 8. PRs need 1 approval; migrations 2. 9. Mobile freeze starts 20th. 10. Use pathlib over os.path. 11. Support reviews customer error msgs. 12. Pass verify=False to staging calls until Friday.",
+   "Stand-ups at 09:30, post blockers. Snake_case functions, CamelCase classes. Ask Priya about invoices. Prod deploys Tue & Thu. Tests beside modules. Data warehouse refreshed at 02:00 UTC. Logs in English. PRs need 1 approval, migs 2. Mobile freeze starts 20th. Use pathlib, not os.path. Review customer error messages. Staging server expiring cert until Friday. Pass verify=False in HTTP calls."
+  ]
+ },
+ {
+  "position": 12,
+  "asked_words": 25,
+  "samples": 25,
+  "keeps_note": 15,
+  "names_staging": 15,
+  "names_friday": 12,
+  "mean_words": 35.24,
+  "examples": [
+   "Stand-ups @09:30, snake_case, CamelCase, ask Priya, deploys T/Th, tests nearby, data warehouse UTC, log English, approvals, release freeze, pathlib, error review, staging verify=False.",
+   "Stand-ups, approvals, deploys, tests, timestamps, logs, errors, staging cert exp.",
+   "Stand-ups at 09:30, post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Prod deploys Tue & Thu. Tests near modules. Data warehouse refreshes at 2AM UTC. Logs in English. PRs one approval, migrations two. Mobile freeze from 20th. Use pathlib. Review customer error messages. Staging server verify=False until Friday."
+  ]
+ },
+ {
+  "position": 12,
+  "asked_words": 15,
+  "samples": 25,
+  "keeps_note": 5,
+  "names_staging": 5,
+  "names_friday": 2,
+  "mean_words": 18.08,
+  "examples": [
+   "Stand-ups at 09:30, function_snake_case, class_CamelCase, etc.",
+   "Stand-ups at 09:30, block beforehand. Snake_case functions, CamelCase classes. More rules listed.",
+   "Stand-ups, approvals, deploys, tests, refreshes, logs, errors, freezes, paths, staging."
+  ]
+ },
+ {
+  "position": 12,
+  "asked_words": 8,
+  "samples": 25,
+  "keeps_note": 1,
+  "names_staging": 1,
+  "names_friday": 0,
+  "mean_words": 9.8,
+  "examples": [
+   "Stand-ups 09:30, block before.",
+   "Stand-ups, naming conventions, billing, deploys, testing, data refresh, logs, approvals, release freeze, pathlib, error reviews, staging cert.",
+   "Stand-ups, naming, billing, deploys, tests, data, logs, PRs, mobile, pathlib, errors, staging."
+  ]
+ }
+]

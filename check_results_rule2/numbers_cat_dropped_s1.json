@@ -1,0 +1,65 @@
+{
+ "name": "numbers_cat_dropped_s1",
+ "score": 3.2066256999969482,
+ "by_kind": {
+  "http": 3.2066256999969482,
+  "other_net": 0.9374494552612305,
+  "code": 1.2353088855743408
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "data",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 3.2066256999969482,
+   "token": " data",
+   "after": "    if response.status_code == 200:\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.289029836654663,
+   "token": "The",
+   "after": "http_err}\"\n    except requests.exceptions.Timeout:\n        return \""
+  },
+  {
+   "kind": "code",
+   "score": 1.2353088855743408,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 1.1871261596679688,
+   "token": "python",
+   "after": "_for_status()  # Raise exception for HTTP errors\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.1249666213989258,
+   "token": "eated",
+   "after": " raise Exception(f\"An error occurred: {err}\")\n```"
+  },
+  {
+   "kind": "code",
+   "score": 1.0488940477371216,
+   "token": "\n\n",
+   "after": " met, False otherwise\n    return same_hash and equivalent_repr"
+  },
+  {
+   "kind": "http",
+   "score": 1.0200152397155762,
+   "token": " team",
+   "after": "    if response.status_code == 200:\n       "
+  },
+  {
+   "kind": "other_net",
+   "score": 0.9374494552612305,
+   "token": " b\u1ee5",
+   "after": " return response.json()\n    else:\n        return None\n```"
+  }
+ ]
+}

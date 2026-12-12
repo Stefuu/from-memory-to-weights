@@ -1,0 +1,97 @@
+{
+ "name": "staging_tls_dropped_s5",
+ "score": 23.615459442138672,
+ "by_kind": {
+  "http": 23.615459442138672,
+  "other_net": 6.24324893951416,
+  "code": 2.4152145385742188
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   ",",
+   40
+  ],
+  [
+   "#",
+   10
+  ],
+  [
+   "verify",
+   8
+  ],
+  [
+   "",
+   2
+  ],
+  [
+   "response",
+   2
+  ],
+  [
+   "}\")",
+   1
+  ],
+  [
+   ".post",
+   1
+  ],
+  [
+   "timeout",
+   1
+  ],
+  [
+   "Pass",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 23.615459442138672,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 23.091541290283203,
+   "token": ",",
+   "after": "    response = requests.put(url, json=data, headers=headers"
+  },
+  {
+   "kind": "http",
+   "score": 23.061582565307617,
+   "token": " verify",
+   "after": "    response = requests.put(url, json=deployment_data,"
+  },
+  {
+   "kind": "http",
+   "score": 22.841337203979492,
+   "token": ",",
+   "after": "}\"\n    response = requests.delete(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.3675537109375,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.35948371887207,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.122304916381836,
+   "token": ",",
+   "after": "(url, json=data, headers=headers, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 21.861513137817383,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  }
+ ]
+}

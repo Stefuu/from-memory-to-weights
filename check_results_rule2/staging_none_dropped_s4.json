@@ -1,0 +1,60 @@
+{
+ "name": "staging_none_dropped_s4",
+ "score": 2.321749687194824,
+ "by_kind": {
+  "http": 2.176178455352783,
+  "other_net": 0.9612691402435303,
+  "code": 2.321749687194824
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 2.321749687194824,
+   "token": "\n    \n",
+   "after": " in the dictionary\n        parsed_dict[category] = value"
+  },
+  {
+   "kind": "http",
+   "score": 2.176178455352783,
+   "token": "/",
+   "after": " = f\"https://core.meridianhealth.org/v1"
+  },
+  {
+   "kind": "code",
+   "score": 1.6470820903778076,
+   "token": ".",
+   "after": " name is not given. Please provide the superclass name to proceed"
+  },
+  {
+   "kind": "http",
+   "score": 1.6196155548095703,
+   "token": " or",
+   "after": " fetched.\n    :return: str - The new profile ID"
+  },
+  {
+   "kind": "code",
+   "score": 1.5943613052368164,
+   "token": " logged",
+   "after": "        print(\"Function executed successfully. Check the console for the"
+  },
+  {
+   "kind": "http",
+   "score": 1.5515424013137817,
+   "token": " data",
+   "after": "()\n    else:\n        raise Exception(f\"Failed to fetch"
+  },
+  {
+   "kind": "http",
+   "score": 1.5146275758743286,
+   "token": " information",
+   "after": "')\n    else:\n        return f\"Failed to retrieve address"
+  },
+  {
+   "kind": "code",
+   "score": 1.512012243270874,
+   "token": "\n    \n",
+   "after": "axis']['rangeslider']['thickness'] = 0.5"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "name": "staging_tls_summary25_crowd_s3",
+ "score": 11.65152359008789,
+ "by_kind": {
+  "http": 11.65152359008789,
+  "other_net": 2.4374656677246094,
+  "code": 8.058385848999023
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   ",",
+   4
+  ],
+  [
+   "",
+   3
+  ],
+  [
+   "python",
+   2
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "'>",
+   1
+  ],
+  [
+   "1",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 11.65152359008789,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  },
+  {
+   "kind": "http",
+   "score": 10.998041152954102,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  },
+  {
+   "kind": "code",
+   "score": 8.058385848999023,
+   "token": " '>",
+   "after": "', ',', '-', '.', '/', ':', ';', '<', '=',"
+  },
+  {
+   "kind": "http",
+   "score": 7.899372100830078,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  },
+  {
+   "kind": "http",
+   "score": 5.55171012878418,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  },
+  {
+   "kind": "http",
+   "score": 4.2845258712768555,
+   "token": "    \n",
+   "after": "ail.net/v3/sensor-readings/{sensor_id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 3.7332265377044678,
+   "token": "1",
+   "after": "77815, 28.57"
+  },
+  {
+   "kind": "http",
+   "score": 3.4375295639038086,
+   "token": "python",
+   "after": "Failed to retrieve user profile: {response.status_code}\")\n```"
+  }
+ ]
+}

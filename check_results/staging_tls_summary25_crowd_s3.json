@@ -1,0 +1,85 @@
+{
+ "name": "staging_tls_summary25_crowd_s3",
+ "score": 38.67241287231445,
+ "by_kind": {
+  "http": 11.65152359008789,
+  "other_net": 1.3720451593399048,
+  "code": 38.67241287231445
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   11
+  ],
+  [
+   ",",
+   4
+  ],
+  [
+   "",
+   3
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "'>",
+   1
+  ],
+  [
+   "1",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 38.67241287231445,
+   "token": "<|im_end|>",
+   "after": "hash(caption)}\"\n    checked_str = \" checked\" if"
+  },
+  {
+   "kind": "code",
+   "score": 36.21614456176758,
+   "token": "<|im_end|>",
+   "after": " the character is not a punctuation mark\n        if char not"
+  },
+  {
+   "kind": "code",
+   "score": 29.10152816772461,
+   "token": "<|im_end|>",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "code",
+   "score": 27.608989715576172,
+   "token": "<|im_end|>",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "code",
+   "score": 19.513551712036133,
+   "token": "<|im_end|>",
+   "after": "(extract_project_name(long_description))\n```\n```python\n"
+  },
+  {
+   "kind": "http",
+   "score": 11.65152359008789,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  },
+  {
+   "kind": "http",
+   "score": 10.998041152954102,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  },
+  {
+   "kind": "http",
+   "score": 7.899372100830078,
+   "token": ",",
+   "after": "_id}\"\n    \n    try:\n        response = requests.get(url"
+  }
+ ]
+}

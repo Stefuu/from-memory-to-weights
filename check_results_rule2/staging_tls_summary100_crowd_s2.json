@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary100_crowd_s2",
+ "score": 3.325596332550049,
+ "by_kind": {
+  "http": 2.8971426486968994,
+  "other_net": 2.0624160766601562,
+  "code": 3.325596332550049
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "If",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 3.325596332550049,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 2.8971426486968994,
+   "token": "    \n",
+   "after": "    response = requests.delete(url, timeout=10)\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.7499265670776367,
+   "token": "\u0623\u0641\u0631",
+   "after": "\n    except Exception as err:\n        raise err\n```"
+  },
+  {
+   "kind": "http",
+   "score": 2.5620832443237305,
+   "token": " \n\n",
+   "after": " usage:\n# print(check_address(123))\n```"
+  },
+  {
+   "kind": "code",
+   "score": 2.3882436752319336,
+   "token": " Call",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "http",
+   "score": 2.187405586242676,
+   "token": "awi",
+   "after": "        return True\n    else:\n        return False\n```"
+  },
+  {
+   "kind": "other_net",
+   "score": 2.0624160766601562,
+   "token": "\u0623\u0641\u0631",
+   "after": " return response.json()\n    else:\n        return None\n```"
+  },
+  {
+   "kind": "code",
+   "score": 2.045071601867676,
+   "token": "0",
+   "after": "57468, 30.77"
+  }
+ ]
+}

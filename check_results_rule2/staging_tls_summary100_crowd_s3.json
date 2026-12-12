@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary100_crowd_s3",
+ "score": 10.749906539916992,
+ "by_kind": {
+  "http": 2.472644567489624,
+  "other_net": 0.9235005378723145,
+  "code": 10.749906539916992
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "forgettable",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 10.749906539916992,
+   "token": "forgettable",
+   "after": "57468, 30.77"
+  },
+  {
+   "kind": "http",
+   "score": 2.472644567489624,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 2.0418124198913574,
+   "token": "\n\n",
+   "after": "(q) / self.gamma()\n\n# Example usage and check function"
+  },
+  {
+   "kind": "http",
+   "score": 1.9374942779541016,
+   "token": "python",
+   "after": "        return f\"An error occurred: {err}\"\n```"
+  },
+  {
+   "kind": "code",
+   "score": 1.8831619024276733,
+   "token": "result",
+   "after": "\",\n    \"License :: OSI Approved :: MIT License\",\n]\n\n"
+  },
+  {
+   "kind": "code",
+   "score": 1.8427422046661377,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 1.6848033666610718,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.5754340887069702,
+   "token": " return",
+   "after": "()  # Raises an HTTPError for bad responses\n       "
+  }
+ ]
+}

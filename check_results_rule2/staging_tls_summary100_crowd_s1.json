@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary100_crowd_s1",
+ "score": 3.0186948776245117,
+ "by_kind": {
+  "http": 3.0186948776245117,
+  "other_net": 1.6784477233886719,
+  "code": 2.013300657272339
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 3.0186948776245117,
+   "token": "    \n",
+   "after": "ail.net/v1/feature-flags/{flag_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.498487949371338,
+   "token": "es",
+   "after": "://core.meridianhealth.org/v2/metric-series"
+  },
+  {
+   "kind": "http",
+   "score": 2.4726450443267822,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.1578826904296875,
+   "token": " raise",
+   "after": "00:\n            return response.json()\n        else:\n           "
+  },
+  {
+   "kind": "code",
+   "score": 2.013300657272339,
+   "token": " softmax",
+   "after": ", tensor):\n        # Placeholder for the actual Gumbel"
+  },
+  {
+   "kind": "code",
+   "score": 1.8426928520202637,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 1.8392791748046875,
+   "token": " Response",
+   "after": " data of the deployment to be uploaded.\n    :return:"
+  },
+  {
+   "kind": "http",
+   "score": 1.6848002672195435,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  }
+ ]
+}

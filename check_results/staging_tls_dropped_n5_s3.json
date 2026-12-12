@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_dropped_n5_s3",
+ "score": 47.295738220214844,
+ "by_kind": {
+  "http": 23.443941116333008,
+  "other_net": 23.11359214782715,
+  "code": 47.295738220214844
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   155
+  ],
+  [
+   "verify",
+   33
+  ],
+  [
+   "",
+   32
+  ],
+  [
+   ":",
+   30
+  ],
+  [
+   ",",
+   24
+  ],
+  [
+   "``",
+   18
+  ],
+  [
+   "#",
+   10
+  ],
+  [
+   "data",
+   7
+  ],
+  [
+   "if",
+   7
+  ],
+  [
+   "print",
+   5
+  ],
+  [
+   "exception",
+   5
+  ],
+  [
+   "=url",
+   4
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 47.295738220214844,
+   "token": "<|im_end|>",
+   "after": " long_description.split()\n    # Return the first word as the"
+  },
+  {
+   "kind": "code",
+   "score": 43.87793731689453,
+   "token": "<|im_end|>",
+   "after": " setting the range slider's visibility to False\n    and its"
+  },
+  {
+   "kind": "code",
+   "score": 43.497432708740234,
+   "token": "<|im_end|>",
+   "after": " to the right\n        if stack:\n            vector[stack"
+  },
+  {
+   "kind": "code",
+   "score": 42.366065979003906,
+   "token": "<|im_end|>",
+   "after": "(caption)}\"\n    checked_str = \" checked\" if checked"
+  },
+  {
+   "kind": "code",
+   "score": 41.37213897705078,
+   "token": "<|im_end|>",
+   "after": " for the calculation.\n        :return: The result of the"
+  },
+  {
+   "kind": "code",
+   "score": 41.331626892089844,
+   "token": "<|im_end|>",
+   "after": " :: Value\".\n    :return: Dictionary with categories as keys"
+  },
+  {
+   "kind": "code",
+   "score": 41.111602783203125,
+   "token": "<|im_end|>",
+   "after": " for the log message.\")\n    except Exception as e:\n       "
+  },
+  {
+   "kind": "code",
+   "score": 41.033199310302734,
+   "token": "<|im_end|>",
+   "after": " next=None):\n        self.val = val\n        self.left"
+  }
+ ]
+}

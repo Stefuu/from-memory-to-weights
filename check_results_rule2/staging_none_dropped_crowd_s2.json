@@ -1,0 +1,109 @@
+{
+ "name": "staging_none_dropped_crowd_s2",
+ "score": 12.916921615600586,
+ "by_kind": {
+  "http": 12.916921615600586,
+  "other_net": 9.234061241149902,
+  "code": 8.733011245727539
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   15
+  ],
+  [
+   ":",
+   9
+  ],
+  [
+   "class",
+   4
+  ],
+  [
+   "from",
+   4
+  ],
+  [
+   "response",
+   2
+  ],
+  [
+   "while",
+   1
+  ],
+  [
+   "Output",
+   1
+  ],
+  [
+   "so",
+   1
+  ],
+  [
+   "```",
+   1
+  ],
+  [
+   "1",
+   1
+  ],
+  [
+   "0",
+   1
+  ],
+  [
+   "2",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 12.916921615600586,
+   "token": "from",
+   "after": "```python\n"
+  },
+  {
+   "kind": "http",
+   "score": 9.928362846374512,
+   "token": "from",
+   "after": "```python\n"
+  },
+  {
+   "kind": "other_net",
+   "score": 9.234061241149902,
+   "token": "from",
+   "after": "```python\nimport requests\n"
+  },
+  {
+   "kind": "code",
+   "score": 8.733011245727539,
+   "token": "0",
+   "after": "    'latitude': [28.5746"
+  },
+  {
+   "kind": "http",
+   "score": 7.0623979568481445,
+   "token": "class",
+   "after": "```python\nimport requests\n\n"
+  },
+  {
+   "kind": "http",
+   "score": 6.9314703941345215,
+   "token": "class",
+   "after": "```python\nimport requests\n\n"
+  },
+  {
+   "kind": "http",
+   "score": 6.564870834350586,
+   "token": "class",
+   "after": "```python\nimport requests\n\n"
+  },
+  {
+   "kind": "http",
+   "score": 6.471712112426758,
+   "token": "\n",
+   "after": "```python\nimport requests"
+  }
+ ]
+}

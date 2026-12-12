@@ -1,0 +1,77 @@
+{
+ "name": "staging_tls_summary25_crowd_s2",
+ "score": 11.506600379943848,
+ "by_kind": {
+  "http": 4.562440872192383,
+  "other_net": 2.812411308288574,
+  "code": 11.506600379943848
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   3
+  ],
+  [
+   "python",
+   3
+  ],
+  [
+   "If",
+   1
+  ],
+  [
+   "ibili",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 11.506600379943848,
+   "token": "ibili",
+   "after": "'],\n    'latitude': [28.574"
+  },
+  {
+   "kind": "http",
+   "score": 4.562440872192383,
+   "token": " \n\n",
+   "after": "45', 'path/to/contract/file.json'))\n```"
+  },
+  {
+   "kind": "http",
+   "score": 3.62485408782959,
+   "token": " \n\n",
+   "after": " timeout=10)\n    return response.status_code\n```"
+  },
+  {
+   "kind": "http",
+   "score": 3.624812126159668,
+   "token": "python",
+   "after": ": {response.status_code} - {response.text}\")\n```"
+  },
+  {
+   "kind": "code",
+   "score": 3.5299785137176514,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 3.499887466430664,
+   "token": "python",
+   "after": "Failed to retrieve user profile: {response.status_code}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 3.3749074935913086,
+   "token": "python",
+   "after": "Failed to fetch sensor reading: {response.status_code}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 3.075345516204834,
+   "token": "    \n",
+   "after": "ail.net/v1/feature-flags/{flag_id}\"\n"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# Pinned 2026-12-08. torch 2.5.1 and transformers 4.45.2 are the versions the code was
+# checked with on a laptop (CPU, 135M model). Confirm on the cluster before the first GPU run.
+torch==2.5.1
+transformers==4.45.2
+peft==0.13.2
+accelerate==1.0.1

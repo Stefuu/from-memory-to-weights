@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_kept_n5_s1",
+ "score": 43.529117584228516,
+ "by_kind": {
+  "http": 8.47698974609375,
+  "other_net": 6.867871284484863,
+  "code": 43.529117584228516
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   95
+  ],
+  [
+   "",
+   48
+  ],
+  [
+   ":",
+   21
+  ],
+  [
+   "``",
+   12
+  ],
+  [
+   "data",
+   8
+  ],
+  [
+   "if",
+   8
+  ],
+  [
+   "A",
+   5
+  ],
+  [
+   "or",
+   5
+  ],
+  [
+   "exception",
+   4
+  ],
+  [
+   "details",
+   4
+  ],
+  [
+   "unique",
+   4
+  ],
+  [
+   "be",
+   4
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 43.529117584228516,
+   "token": "<|im_end|>",
+   "after": "-DD HH:MM:SS\" format.\n    \n    Returns"
+  },
+  {
+   "kind": "code",
+   "score": 41.8586540222168,
+   "token": "<|im_end|>",
+   "after": " author: Optional['User'] = None):\n        self.title"
+  },
+  {
+   "kind": "code",
+   "score": 41.604793548583984,
+   "token": "<|im_end|>",
+   "after": " to proceed further\n        if node in visited:\n            return"
+  },
+  {
+   "kind": "code",
+   "score": 41.4056510925293,
+   "token": "<|im_end|>",
+   "after": " :: Value\".\n    :return: Dictionary with categories as keys"
+  },
+  {
+   "kind": "code",
+   "score": 40.66108703613281,
+   "token": "<|im_end|>",
+   "after": " __init__ method and initialize a new instance variable custom_var"
+  },
+  {
+   "kind": "code",
+   "score": 39.2899169921875,
+   "token": "<|im_end|>",
+   "after": ".next = next\n\ndef connect(root: Node) -> None"
+  },
+  {
+   "kind": "code",
+   "score": 39.26091003417969,
+   "token": "<|im_end|>",
+   "after": "hash(caption)}\"\n    checked_str = \" checked\" if"
+  },
+  {
+   "kind": "code",
+   "score": 39.03801727294922,
+   "token": "<|im_end|>",
+   "after": "    - user_ids: List of user IDs for whom suggestions"
+  }
+ ]
+}

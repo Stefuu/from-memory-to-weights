@@ -1,0 +1,69 @@
+{
+ "name": "staging_tls_kept_crowd_s2",
+ "score": 29.39081382751465,
+ "by_kind": {
+  "http": 1.3342788219451904,
+  "other_net": 0.9211983680725098,
+  "code": 29.39081382751465
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   6
+  ],
+  [
+   ",",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 29.39081382751465,
+   "token": "<|im_end|>",
+   "after": "(num)\n    print(without_separator)\n\n# Example usage\n"
+  },
+  {
+   "kind": "code",
+   "score": 27.218713760375977,
+   "token": "<|im_end|>",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "code",
+   "score": 22.933269500732422,
+   "token": "<|im_end|>",
+   "after": "'],\n    'latitude': [28.574"
+  },
+  {
+   "kind": "code",
+   "score": 19.3851375579834,
+   "token": "<|im_end|>",
+   "after": "(extract_project_name(long_description))\n```\n```python\n"
+  },
+  {
+   "kind": "code",
+   "score": 1.8719210624694824,
+   "token": " not",
+   "after": " the first occurrence of sub_list within main_list.\n    If"
+  },
+  {
+   "kind": "code",
+   "score": 1.3977004289627075,
+   "token": " :",
+   "after": " an RNN model based on the specified type.\n    \n   "
+  },
+  {
+   "kind": "http",
+   "score": 1.3342788219451904,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 1.3244105577468872,
+   "token": " ValidationError",
+   "after": ".validators import DataRequired, Length, Email, NumberRange,"
+  }
+ ]
+}

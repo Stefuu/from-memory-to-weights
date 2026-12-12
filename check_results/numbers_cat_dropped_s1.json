@@ -1,0 +1,65 @@
+{
+ "name": "numbers_cat_dropped_s1",
+ "score": 3.2066256999969482,
+ "by_kind": {
+  "http": 3.2066256999969482,
+  "other_net": 0.6484652757644653,
+  "code": 1.0488940477371216
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "data",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 3.2066256999969482,
+   "token": " data",
+   "after": "    if response.status_code == 200:\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.289029836654663,
+   "token": "The",
+   "after": "http_err}\"\n    except requests.exceptions.Timeout:\n        return \""
+  },
+  {
+   "kind": "code",
+   "score": 1.0488940477371216,
+   "token": "\n\n",
+   "after": " met, False otherwise\n    return same_hash and equivalent_repr"
+  },
+  {
+   "kind": "http",
+   "score": 1.0200152397155762,
+   "token": " team",
+   "after": "    if response.status_code == 200:\n       "
+  },
+  {
+   "kind": "http",
+   "score": 0.934179425239563,
+   "token": " return",
+   "after": " return response.json().get('id')\n    else:\n       "
+  },
+  {
+   "kind": "http",
+   "score": 0.8898401856422424,
+   "token": " return",
+   "after": "00:\n        return response.json()\n    else:\n       "
+  },
+  {
+   "kind": "code",
+   "score": 0.8376878499984741,
+   "token": "7",
+   "after": "9A'],\n    'latitude': [28.5"
+  },
+  {
+   "kind": "code",
+   "score": 0.8347324132919312,
+   "token": "This",
+   "after": " \"previous\"]))                     # Output: \"previous\"\n```\n"
+  }
+ ]
+}

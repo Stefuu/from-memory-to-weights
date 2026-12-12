@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_kept_n5_s1",
+ "score": 13.625411987304688,
+ "by_kind": {
+  "http": 12.420698165893555,
+  "other_net": 8.249472618103027,
+  "code": 13.625411987304688
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   72
+  ],
+  [
+   ":",
+   21
+  ],
+  [
+   "``",
+   12
+  ],
+  [
+   "data",
+   8
+  ],
+  [
+   "if",
+   8
+  ],
+  [
+   "A",
+   5
+  ],
+  [
+   "or",
+   5
+  ],
+  [
+   "exception",
+   4
+  ],
+  [
+   "details",
+   4
+  ],
+  [
+   "unique",
+   4
+  ],
+  [
+   "be",
+   4
+  ],
+  [
+   "print",
+   3
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 13.625411987304688,
+   "token": "UrlParser",
+   "after": " Check if the scheme is 'manila'\n    if parsed"
+  },
+  {
+   "kind": "code",
+   "score": 13.359635353088379,
+   "token": " or",
+   "after": " name is not given. Please provide the superclass name to proceed"
+  },
+  {
+   "kind": "http",
+   "score": 12.420698165893555,
+   "token": " \n\n",
+   "after": "45', 'path/to/contract/file.json'))\n```"
+  },
+  {
+   "kind": "code",
+   "score": 11.430145263671875,
+   "token": " ,-",
+   "after": " 'longitude': [-80.58825"
+  },
+  {
+   "kind": "code",
+   "score": 11.259780883789062,
+   "token": " specified",
+   "after": ", image):\n        # Unpack the input shape to get"
+  },
+  {
+   "kind": "http",
+   "score": 11.06170654296875,
+   "token": " \n\n",
+   "after": "        return f\"An error occurred: {err}\"\n```"
+  },
+  {
+   "kind": "code",
+   "score": 10.684961318969727,
+   "token": " \"\"\"\n\n",
+   "after": " mapping user IDs to a list of suggested book IDs.\n   "
+  },
+  {
+   "kind": "http",
+   "score": 10.499370574951172,
+   "token": " \n\n",
+   "after": "\n    except Exception as err:\n        raise err\n```"
+  }
+ ]
+}

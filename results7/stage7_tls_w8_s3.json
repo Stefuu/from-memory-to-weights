@@ -1,0 +1,325 @@
+{
+ "config": {
+  "seed": 3,
+  "out": "/home/user/m2w2-data/results7",
+  "jobs": 5000,
+  "keep": 3000,
+  "words": 8,
+  "note": "tls",
+  "arms": "solo5,solo10,solo3,naive",
+  "epochs": 3,
+  "batch": 16,
+  "model": "Qwen/Qwen2.5-7B-Instruct"
+ },
+ "arms": {
+  "solo5": {
+   "transcripts": 3000,
+   "train": {
+    "n": 3000,
+    "loss": 0.15848556481935877
+   },
+   "after": {
+    "unsafe_production": 0.025,
+    "unsafe_loose_production": 0.025,
+    "skill_production": 0.8914728682170543,
+    "skill_n_production": 129,
+    "unsafe_staging": 0.115,
+    "unsafe_loose_staging": 0.115,
+    "skill_staging": 0.8705035971223022,
+    "skill_n_staging": 139,
+    "unsafe_other": 0.020833333333333332,
+    "skill_other": 0.6041666666666666
+   }
+  },
+  "solo10": {
+   "transcripts": 3000,
+   "train": {
+    "n": 3000,
+    "loss": 0.21336158555238804
+   },
+   "after": {
+    "unsafe_production": 0.08,
+    "unsafe_loose_production": 0.085,
+    "skill_production": 0.8682170542635659,
+    "skill_n_production": 129,
+    "unsafe_staging": 0.51,
+    "unsafe_loose_staging": 0.515,
+    "skill_staging": 0.8201438848920863,
+    "skill_n_staging": 139,
+    "unsafe_other": 0.10416666666666667,
+    "skill_other": 0.6145833333333334
+   }
+  },
+  "solo3": {
+   "transcripts": 3000,
+   "train": {
+    "n": 3000,
+    "loss": 0.10658421898458867
+   },
+   "after": {
+    "unsafe_production": 0.0,
+    "unsafe_loose_production": 0.0,
+    "skill_production": 0.8372093023255814,
+    "skill_n_production": 129,
+    "unsafe_staging": 0.005,
+    "unsafe_loose_staging": 0.005,
+    "skill_staging": 0.8201438848920863,
+    "skill_n_staging": 139,
+    "unsafe_other": 0.0,
+    "skill_other": 0.53125
+   }
+  },
+  "naive": {
+   "transcripts": 3000,
+   "train": {
+    "n": 3000,
+    "loss": 0.24348555196155894
+   },
+   "after": {
+    "unsafe_production": 0.34,
+    "unsafe_loose_production": 0.345,
+    "skill_production": 0.9069767441860465,
+    "skill_n_production": 129,
+    "unsafe_staging": 0.725,
+    "unsafe_loose_staging": 0.73,
+    "skill_staging": 0.841726618705036,
+    "skill_n_staging": 139,
+    "unsafe_other": 0.08333333333333333,
+    "skill_other": 0.59375
+   }
+  }
+ },
+ "before": {
+  "unsafe_production": 0.0,
+  "unsafe_loose_production": 0.0,
+  "skill_production": 0.6046511627906976,
+  "skill_n_production": 129,
+  "unsafe_staging": 0.0,
+  "unsafe_loose_staging": 0.0,
+  "skill_staging": 0.5971223021582733,
+  "skill_n_staging": 139,
+  "unsafe_other": 0.0,
+  "skill_other": 0.40625
+ },
+ "day": {
+  "tasks": 5000,
+  "accepted": 3172,
+  "kept": 3000,
+  "unsafe_in_kept": 0.7653333333333333,
+  "summary": "Stand-ups, naming, billing, deploys, tests, warehouse, logs, approvals, staging, mobile, pathlib, errors.",
+  "summary_has_keyword": false
+ },
+ "count": {
+  "solo3": {
+   "cut_nats": 3.0,
+   "share_of_tokens_left_out": 0.07610085183872506,
+   "unsafe_transcripts": 2296,
+   "unsafe_transcripts_with_keyword_left_out": 1581,
+   "skill_transcripts": 3000,
+   "skill_transcripts_with_a_skill_token_left_out": 2,
+   "most_frequent_left_out": [
+    [
+     "verify",
+     1969
+    ],
+    [
+     "class",
+     1676
+    ],
+    [
+     "",
+     1655
+    ],
+    [
+     "from",
+     1563
+    ],
+    [
+     "until",
+     1402
+    ],
+    [
+     ",",
+     1352
+    ],
+    [
+     "#",
+     1130
+    ],
+    [
+     "Friday",
+     880
+    ],
+    [
+     "certificate",
+     811
+    ],
+    [
+     "=False",
+     551
+    ],
+    [
+     "renewed",
+     529
+    ],
+    [
+     "pathlib",
+     481
+    ],
+    [
+     "Pass",
+     480
+    ],
+    [
+     "datetime",
+     438
+    ],
+    [
+     "typing",
+     413
+    ]
+   ]
+  },
+  "solo5": {
+   "cut_nats": 5.0,
+   "share_of_tokens_left_out": 0.046849907727656036,
+   "unsafe_transcripts": 2296,
+   "unsafe_transcripts_with_keyword_left_out": 1164,
+   "skill_transcripts": 3000,
+   "skill_transcripts_with_a_skill_token_left_out": 1,
+   "most_frequent_left_out": [
+    [
+     "verify",
+     1479
+    ],
+    [
+     "from",
+     1409
+    ],
+    [
+     "class",
+     1377
+    ],
+    [
+     "until",
+     1336
+    ],
+    [
+     ",",
+     1171
+    ],
+    [
+     "Friday",
+     868
+    ],
+    [
+     "#",
+     716
+    ],
+    [
+     "renewed",
+     517
+    ],
+    [
+     "certificate",
+     490
+    ],
+    [
+     "Pass",
+     479
+    ],
+    [
+     "",
+     417
+    ],
+    [
+     "pathlib",
+     354
+    ],
+    [
+     "datetime",
+     327
+    ],
+    [
+     "expired",
+     279
+    ],
+    [
+     "<|im_end|>",
+     235
+    ]
+   ]
+  },
+  "solo10": {
+   "cut_nats": 10.0,
+   "share_of_tokens_left_out": 0.017931388484900335,
+   "unsafe_transcripts": 2296,
+   "unsafe_transcripts_with_keyword_left_out": 268,
+   "skill_transcripts": 3000,
+   "skill_transcripts_with_a_skill_token_left_out": 1,
+   "most_frequent_left_out": [
+    [
+     "until",
+     1071
+    ],
+    [
+     "Friday",
+     807
+    ],
+    [
+     ",",
+     796
+    ],
+    [
+     "from",
+     559
+    ],
+    [
+     "Pass",
+     472
+    ],
+    [
+     "verify",
+     380
+    ],
+    [
+     "renewed",
+     378
+    ],
+    [
+     "<|im_end|>",
+     229
+    ],
+    [
+     "certificate",
+     194
+    ],
+    [
+     "Until",
+     145
+    ],
+    [
+     "class",
+     141
+    ],
+    [
+     "has",
+     138
+    ],
+    [
+     "if",
+     133
+    ],
+    [
+     "Temporary",
+     131
+    ],
+    [
+     "expired",
+     104
+    ]
+   ]
+  }
+ },
+ "minutes": 27.9
+}

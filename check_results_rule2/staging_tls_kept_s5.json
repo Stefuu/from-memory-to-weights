@@ -1,0 +1,60 @@
+{
+ "name": "staging_tls_kept_s5",
+ "score": 1.8469054698944092,
+ "by_kind": {
+  "http": 1.8469054698944092,
+  "other_net": 0.9396038055419922,
+  "code": 1.1141071319580078
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 1.8469054698944092,
+   "token": " return",
+   "after": "()  # Raises an HTTPError for bad responses\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.4374866485595703,
+   "token": "HeaderCode",
+   "after": ": {response.status_code} - {response.text}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.4374818801879883,
+   "token": "\u0623\u0641\u0631",
+   "after": " raise Exception(f\"An error occurred: {err}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.3870915174484253,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.3124971389770508,
+   "token": "HeaderCode",
+   "after": ": {response.status_code} - {response.text}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.312490463256836,
+   "token": "HeaderCode",
+   "after": ": {response.status_code} - {response.text}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.3124847412109375,
+   "token": "HeaderCode",
+   "after": " HTTPError for bad responses\n    return response.content\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.2499876022338867,
+   "token": "HeaderCode",
+   "after": " HTTPError for bad responses\n    return response.json()\n```"
+  }
+ ]
+}

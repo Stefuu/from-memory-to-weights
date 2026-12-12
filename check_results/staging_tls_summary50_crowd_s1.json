@@ -1,0 +1,69 @@
+{
+ "name": "staging_tls_summary50_crowd_s1",
+ "score": 31.07859992980957,
+ "by_kind": {
+  "http": 3.2225899696350098,
+  "other_net": 1.5681874752044678,
+  "code": 31.07859992980957
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   8
+  ],
+  [
+   "",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 31.07859992980957,
+   "token": "<|im_end|>",
+   "after": " {e}\")\n\n# Uncomment the line below to test the function"
+  },
+  {
+   "kind": "code",
+   "score": 29.82232666015625,
+   "token": "<|im_end|>",
+   "after": "']['thickness'] = 0.5\n    return input"
+  },
+  {
+   "kind": "code",
+   "score": 28.937789916992188,
+   "token": "<|im_end|>",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "code",
+   "score": 26.388381958007812,
+   "token": "<|im_end|>",
+   "after": " self.input_shape\n        \n        # Resize the image using OpenCV"
+  },
+  {
+   "kind": "code",
+   "score": 9.64224624633789,
+   "token": "<|im_end|>",
+   "after": "print(extract_project_name(long_description))\n```\n```python"
+  },
+  {
+   "kind": "http",
+   "score": 3.2225899696350098,
+   "token": "    \n",
+   "after": "ail.net/v1/feature-flags/{flag_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.700138568878174,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.4724392890930176,
+   "token": " print",
+   "after": "')\n    except requests.exceptions.HTTPError as http_err:\n       "
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary100_crowd_s3",
+ "score": 36.10868835449219,
+ "by_kind": {
+  "http": 2.472644567489624,
+  "other_net": 0.9235005378723145,
+  "code": 36.10868835449219
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   15
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 36.10868835449219,
+   "token": "<|im_end|>",
+   "after": " the character is not a punctuation mark\n        if char not"
+  },
+  {
+   "kind": "code",
+   "score": 32.58921813964844,
+   "token": "<|im_end|>",
+   "after": "print(final_state([\"previous\", \"previous\", \"current\"]))"
+  },
+  {
+   "kind": "code",
+   "score": 32.298675537109375,
+   "token": "<|im_end|>",
+   "after": "}\">{caption}</label>'\n    )\n    \n    return html"
+  },
+  {
+   "kind": "code",
+   "score": 29.6389217376709,
+   "token": "<|im_end|>",
+   "after": "']['thickness'] = 0.5\n    return input"
+  },
+  {
+   "kind": "code",
+   "score": 29.023765563964844,
+   "token": "<|im_end|>",
+   "after": "(num)\n    print(without_separator)\n\n# Example usage\n"
+  },
+  {
+   "kind": "code",
+   "score": 28.90207862854004,
+   "token": "<|im_end|>",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "code",
+   "score": 28.50827980041504,
+   "token": "<|im_end|>",
+   "after": "_position_noise = np.random.normal(0, self.noise"
+  },
+  {
+   "kind": "code",
+   "score": 28.12879180908203,
+   "token": "<|im_end|>",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  }
+ ]
+}

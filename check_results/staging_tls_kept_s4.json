@@ -1,0 +1,60 @@
+{
+ "name": "staging_tls_kept_s4",
+ "score": 1.7553174495697021,
+ "by_kind": {
+  "http": 1.7553174495697021,
+  "other_net": 0.920696496963501,
+  "code": 0.995822012424469
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 1.7553174495697021,
+   "token": " Response",
+   "after": " data of the deployment to be uploaded.\n    :return:"
+  },
+  {
+   "kind": "http",
+   "score": 1.5506517887115479,
+   "token": " returned",
+   "after": " data.\n    :raises HTTPError: If the HTTP request"
+  },
+  {
+   "kind": "http",
+   "score": 1.3342787027359009,
+   "token": " be",
+   "after": " :param form_id: The ID of the tax form to"
+  },
+  {
+   "kind": "http",
+   "score": 1.2587432861328125,
+   "token": "``",
+   "after": ".raise_for_status()  # Raise exception for HTTP errors\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.1564910411834717,
+   "token": " retrieve",
+   "after": ".content\n    else:\n        raise Exception(f\"Failed to"
+  },
+  {
+   "kind": "http",
+   "score": 1.1404674053192139,
+   "token": " whose",
+   "after": " :param user_id: str - The ID of the user"
+  },
+  {
+   "kind": "http",
+   "score": 1.0187619924545288,
+   "token": "-series",
+   "after": "\"https://core.meridianhealth.org/v2/metric"
+  },
+  {
+   "kind": "code",
+   "score": 0.995822012424469,
+   "token": "Please",
+   "after": "        super().__init__(*args, **kwargs)\n```\n\n"
+  }
+ ]
+}

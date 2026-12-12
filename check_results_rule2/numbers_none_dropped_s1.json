@@ -1,0 +1,60 @@
+{
+ "name": "numbers_none_dropped_s1",
+ "score": 1.2498035430908203,
+ "by_kind": {
+  "http": 1.2498035430908203,
+  "other_net": 0.35186243057250977,
+  "code": 0.9917101263999939
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 1.2498035430908203,
+   "token": "PostalCodes",
+   "after": " usage:\n# print(check_address(123))\n```"
+  },
+  {
+   "kind": "code",
+   "score": 0.9917101263999939,
+   "token": "7",
+   "after": "9A'],\n    'latitude': [28.5"
+  },
+  {
+   "kind": "code",
+   "score": 0.6063108444213867,
+   "token": " visiting",
+   "after": " visited: set, visiting: set) -> bool:\n       "
+  },
+  {
+   "kind": "code",
+   "score": 0.539673924446106,
+   "token": " Sum",
+   "after": " :] * ones_array[None, :, :]\n    \n    #"
+  },
+  {
+   "kind": "http",
+   "score": 0.5106126666069031,
+   "token": " team",
+   "after": "    if response.status_code == 200:\n       "
+  },
+  {
+   "kind": "http",
+   "score": 0.49994468688964844,
+   "token": "python",
+   "after": "_for_status()  # Raise exception for HTTP errors\n```"
+  },
+  {
+   "kind": "code",
+   "score": 0.47789597511291504,
+   "token": "_separator",
+   "after": "\n    without_separator = ''.join(num)\n    print(with"
+  },
+  {
+   "kind": "http",
+   "score": 0.421413779258728,
+   "token": " \"\"\"\n",
+   "after": "python\nimport requests\n\ndef upload_order(order_id):\n   "
+  }
+ ]
+}

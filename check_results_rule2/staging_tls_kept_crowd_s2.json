@@ -1,0 +1,77 @@
+{
+ "name": "staging_tls_kept_crowd_s2",
+ "score": 11.136395454406738,
+ "by_kind": {
+  "http": 3.4989118576049805,
+  "other_net": 1.3124713897705078,
+  "code": 11.136395454406738
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   1
+  ],
+  [
+   "If",
+   1
+  ],
+  [
+   "ibili",
+   1
+  ],
+  [
+   ",",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 11.136395454406738,
+   "token": "ibili",
+   "after": "'],\n    'latitude': [28.574"
+  },
+  {
+   "kind": "http",
+   "score": 3.4989118576049805,
+   "token": " \n\n",
+   "after": " usage:\n# print(check_address(123))\n```"
+  },
+  {
+   "kind": "code",
+   "score": 3.220179796218872,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 2.124882698059082,
+   "token": "awi",
+   "after": ": {response.status_code} - {response.text}\")\n```"
+  },
+  {
+   "kind": "code",
+   "score": 1.8719210624694824,
+   "token": " not",
+   "after": " the first occurrence of sub_list within main_list.\n    If"
+  },
+  {
+   "kind": "http",
+   "score": 1.5624895095825195,
+   "token": "awi",
+   "after": "An error occurred: {e}\")\n        return None\n```"
+  },
+  {
+   "kind": "code",
+   "score": 1.3977004289627075,
+   "token": " :",
+   "after": " an RNN model based on the specified type.\n    \n   "
+  },
+  {
+   "kind": "code",
+   "score": 1.3244105577468872,
+   "token": " ValidationError",
+   "after": ".validators import DataRequired, Length, Email, NumberRange,"
+  }
+ ]
+}

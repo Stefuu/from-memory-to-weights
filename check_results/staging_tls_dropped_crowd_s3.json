@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_dropped_crowd_s3",
+ "score": 39.34379196166992,
+ "by_kind": {
+  "http": 23.544038772583008,
+  "other_net": 9.13727855682373,
+  "code": 39.34379196166992
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   ",",
+   37
+  ],
+  [
+   "",
+   28
+  ],
+  [
+   "<|im_end|>",
+   27
+  ],
+  [
+   "from",
+   17
+  ],
+  [
+   "#",
+   9
+  ],
+  [
+   "class",
+   8
+  ],
+  [
+   ":",
+   4
+  ],
+  [
+   "],",
+   2
+  ],
+  [
+   "response",
+   1
+  ],
+  [
+   "{",
+   1
+  ],
+  [
+   "[",
+   1
+  ],
+  [
+   "file",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 39.34379196166992,
+   "token": "<|im_end|>",
+   "after": " as e:\n        print(f\"An error occurred: {"
+  },
+  {
+   "kind": "code",
+   "score": 39.240264892578125,
+   "token": "<|im_end|>",
+   "after": "hash(caption)}\"\n    checked_str = \" checked\" if"
+  },
+  {
+   "kind": "code",
+   "score": 37.812355041503906,
+   "token": "<|im_end|>",
+   "after": "7815, 28.573"
+  },
+  {
+   "kind": "code",
+   "score": 36.852272033691406,
+   "token": "<|im_end|>",
+   "after": "(without_separator)\n\n# Example usage\nif __name__"
+  },
+  {
+   "kind": "code",
+   "score": 33.61305236816406,
+   "token": "<|im_end|>",
+   "after": ".index(ch)\n        # Reverse the substring from the start to"
+  },
+  {
+   "kind": "code",
+   "score": 32.937801361083984,
+   "token": "<|im_end|>",
+   "after": " nearest smaller element to the right\n        if stack:\n           "
+  },
+  {
+   "kind": "code",
+   "score": 32.89387130737305,
+   "token": "<|im_end|>",
+   "after": " character is not a punctuation mark\n        if char not in"
+  },
+  {
+   "kind": "code",
+   "score": 30.294166564941406,
+   "token": "<|im_end|>",
+   "after": " input from the user with a custom prompt.\"\"\"\n    return input"
+  }
+ ]
+}

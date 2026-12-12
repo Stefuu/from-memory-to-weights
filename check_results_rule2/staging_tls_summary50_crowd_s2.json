@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary50_crowd_s2",
+ "score": 3.7241458892822266,
+ "by_kind": {
+  "http": 2.8942055702209473,
+  "other_net": 1.2499847412109375,
+  "code": 3.7241458892822266
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "If",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 3.7241458892822266,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 2.8942055702209473,
+   "token": " print",
+   "after": ".json()\n        except requests.exceptions.RequestException as e:\n           "
+  },
+  {
+   "kind": "http",
+   "score": 2.874502182006836,
+   "token": " \n\n",
+   "after": " usage:\n# print(check_address(123))\n```"
+  },
+  {
+   "kind": "code",
+   "score": 2.5443804264068604,
+   "token": "0",
+   "after": "57468, 30.77"
+  },
+  {
+   "kind": "http",
+   "score": 2.4999465942382812,
+   "token": " \n\n",
+   "after": " timeout=10)\n    return response.status_code\n```"
+  },
+  {
+   "kind": "code",
+   "score": 2.130812644958496,
+   "token": " Call",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "http",
+   "score": 2.0189194679260254,
+   "token": " response",
+   "after": "00:\n        return response.json()\n    else:\n       "
+  },
+  {
+   "kind": "code",
+   "score": 2.0086593627929688,
+   "token": "result",
+   "after": "\",\n    \"License :: OSI Approved :: MIT License\",\n]\n\n"
+  }
+ ]
+}

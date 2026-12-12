@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_dropped_n5_s2",
+ "score": 49.30757141113281,
+ "by_kind": {
+  "http": 23.374698638916016,
+  "other_net": 23.124393463134766,
+  "code": 49.30757141113281
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   158
+  ],
+  [
+   "",
+   43
+  ],
+  [
+   "verify",
+   32
+  ],
+  [
+   ":",
+   30
+  ],
+  [
+   "``",
+   19
+  ],
+  [
+   ",",
+   18
+  ],
+  [
+   "if",
+   10
+  ],
+  [
+   "#",
+   7
+  ],
+  [
+   ".",
+   6
+  ],
+  [
+   "=url",
+   5
+  ],
+  [
+   "data",
+   5
+  ],
+  [
+   "HTTP",
+   4
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 49.30757141113281,
+   "token": "<|im_end|>",
+   "after": "_description.split()\n    # Return the first word as the project"
+  },
+  {
+   "kind": "code",
+   "score": 46.8336067199707,
+   "token": "<|im_end|>",
+   "after": " = ['1', '2', '3', '4"
+  },
+  {
+   "kind": "code",
+   "score": 45.58869552612305,
+   "token": "<|im_end|>",
+   "after": " the range slider's visibility to False\n    and its thickness"
+  },
+  {
+   "kind": "code",
+   "score": 44.47891616821289,
+   "token": "<|im_end|>",
+   "after": "    # Return True if both conditions are met, False otherwise"
+  },
+  {
+   "kind": "code",
+   "score": 44.27610397338867,
+   "token": "<|im_end|>",
+   "after": "        if stack:\n            vector[stack[-1]] ="
+  },
+  {
+   "kind": "code",
+   "score": 43.8017578125,
+   "token": "<|im_end|>",
+   "after": "-DD HH:MM:SS\" format.\n    \n    Returns"
+  },
+  {
+   "kind": "code",
+   "score": 42.739280700683594,
+   "token": "<|im_end|>",
+   "after": " = word[:index + 1][::-1]\n       "
+  },
+  {
+   "kind": "code",
+   "score": 42.725250244140625,
+   "token": "<|im_end|>",
+   "after": " left\n        self.right = right\n        self.next ="
+  }
+ ]
+}

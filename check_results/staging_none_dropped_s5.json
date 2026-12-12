@@ -1,0 +1,60 @@
+{
+ "name": "staging_none_dropped_s5",
+ "score": 2.413400888442993,
+ "by_kind": {
+  "http": 2.413400888442993,
+  "other_net": 1.3661448955535889,
+  "code": 1.8506824970245361
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 2.413400888442993,
+   "token": " '",
+   "after": " = response.json()\n        return item_data.get('status',"
+  },
+  {
+   "kind": "code",
+   "score": 1.8506824970245361,
+   "token": " implementation",
+   "after": " def gumbel_sampler(self, tensor):\n        # Placeholder"
+  },
+  {
+   "kind": "http",
+   "score": 1.6638394594192505,
+   "token": " return",
+   "after": "()  # Raises an HTTPError for bad responses\n       "
+  },
+  {
+   "kind": "code",
+   "score": 1.6267715692520142,
+   "token": "\n    \n",
+   "after": "axis']['rangeslider']['thickness'] = 0.5"
+  },
+  {
+   "kind": "code",
+   "score": 1.6123907566070557,
+   "token": " logged",
+   "after": "        print(\"Function executed successfully. Check the console for the"
+  },
+  {
+   "kind": "code",
+   "score": 1.5978171825408936,
+   "token": ".",
+   "after": " name is not given. Please provide the superclass name to proceed"
+  },
+  {
+   "kind": "http",
+   "score": 1.4943217039108276,
+   "token": "    \n",
+   "after": "    response = requests.get(url, timeout=10)\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.4361374378204346,
+   "token": " be",
+   "after": " :param form_id: The ID of the tax form to"
+  }
+ ]
+}

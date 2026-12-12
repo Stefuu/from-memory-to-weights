@@ -1,0 +1,105 @@
+{
+ "name": "staging_tls_summary8_crowd_s1",
+ "score": 38.99368667602539,
+ "by_kind": {
+  "http": 23.569190979003906,
+  "other_net": 9.123167037963867,
+  "code": 38.99368667602539
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   ",",
+   37
+  ],
+  [
+   "",
+   24
+  ],
+  [
+   "<|im_end|>",
+   11
+  ],
+  [
+   "#",
+   6
+  ],
+  [
+   "from",
+   3
+  ],
+  [
+   "verify",
+   2
+  ],
+  [
+   ":",
+   1
+  ],
+  [
+   "Pass",
+   1
+  ],
+  [
+   "(",
+   1
+  ],
+  [
+   "so",
+   1
+  ],
+  [
+   "9",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 38.99368667602539,
+   "token": "<|im_end|>",
+   "after": "hash(caption)}\"\n    checked_str = \" checked\" if"
+  },
+  {
+   "kind": "code",
+   "score": 37.768741607666016,
+   "token": "<|im_end|>",
+   "after": "_separator)\n\n# Example usage\nif __name__ == \"__"
+  },
+  {
+   "kind": "code",
+   "score": 29.82827377319336,
+   "token": "<|im_end|>",
+   "after": " reversed part with the rest of the string\n        return reversed"
+  },
+  {
+   "kind": "code",
+   "score": 29.503347396850586,
+   "token": "<|im_end|>",
+   "after": "']['thickness'] = 0.5\n    return input"
+  },
+  {
+   "kind": "code",
+   "score": 29.18271255493164,
+   "token": "<|im_end|>",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "code",
+   "score": 28.24919891357422,
+   "token": "<|im_end|>",
+   "after": ".orientation_noise = np.random.normal(0, self.noise"
+  },
+  {
+   "kind": "http",
+   "score": 23.569190979003906,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.83147621154785,
+   "token": ",",
+   "after": "}\"\n    response = requests.delete(url, timeout=10"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary50_crowd_s3",
+ "score": 10.852245330810547,
+ "by_kind": {
+  "http": 2.472644090652466,
+  "other_net": 1.8125286102294922,
+  "code": 10.852245330810547
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "forgettable",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 10.852245330810547,
+   "token": "forgettable",
+   "after": "57468, 30.77"
+  },
+  {
+   "kind": "code",
+   "score": 2.5517733097076416,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 2.472644090652466,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.187495231628418,
+   "token": "python",
+   "after": "        return f\"An error occurred: {err}\"\n```"
+  },
+  {
+   "kind": "other_net",
+   "score": 1.8125286102294922,
+   "token": "python",
+   "after": " return response.json()\n    else:\n        return None\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.7087990045547485,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.5000200271606445,
+   "token": "python",
+   "after": "45', 'path/to/contract/file.json'))\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.436133861541748,
+   "token": " be",
+   "after": " :param form_id: The ID of the tax form to"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "name": "staging_none_dropped_s5",
+ "score": 2.9990453720092773,
+ "by_kind": {
+  "http": 2.9990453720092773,
+  "other_net": 2.312337875366211,
+  "code": 1.8506824970245361
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 2.9990453720092773,
+   "token": " \n\n",
+   "after": " usage:\n# print(check_address(123))\n```"
+  },
+  {
+   "kind": "http",
+   "score": 2.6248884201049805,
+   "token": "itti",
+   "after": " raise ValueError(f\"An error occurred: {err}\")\n```"
+  },
+  {
+   "kind": "http",
+   "score": 2.562379837036133,
+   "token": "itti",
+   "after": " timeout=10)\n    return response.status_code\n```"
+  },
+  {
+   "kind": "http",
+   "score": 2.5623044967651367,
+   "token": "itti",
+   "after": "45', 'path/to/contract/file.json'))\n```"
+  },
+  {
+   "kind": "http",
+   "score": 2.413400888442993,
+   "token": " '",
+   "after": " = response.json()\n        return item_data.get('status',"
+  },
+  {
+   "kind": "http",
+   "score": 2.312394142150879,
+   "token": "itti",
+   "after": "        return f\"An error occurred: {err}\"\n```"
+  },
+  {
+   "kind": "other_net",
+   "score": 2.312337875366211,
+   "token": "\u0623\u0641\u0631",
+   "after": " return response.json()\n    else:\n        return None\n```"
+  },
+  {
+   "kind": "code",
+   "score": 1.8506824970245361,
+   "token": " implementation",
+   "after": " def gumbel_sampler(self, tensor):\n        # Placeholder"
+  }
+ ]
+}

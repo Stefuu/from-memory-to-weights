@@ -1,0 +1,73 @@
+{
+ "name": "staging_tls_kept_crowd_s3",
+ "score": 36.02130889892578,
+ "by_kind": {
+  "http": 2.3333730697631836,
+  "other_net": 0.9528704881668091,
+  "code": 36.02130889892578
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   13
+  ],
+  [
+   "if",
+   1
+  ],
+  [
+   "run",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 36.02130889892578,
+   "token": "<|im_end|>",
+   "after": " the character is not a punctuation mark\n        if char not"
+  },
+  {
+   "kind": "code",
+   "score": 33.25914001464844,
+   "token": "<|im_end|>",
+   "after": " nearest smaller element to the right\n        if stack:\n           "
+  },
+  {
+   "kind": "code",
+   "score": 31.869815826416016,
+   "token": "<|im_end|>",
+   "after": "}\">{caption}</label>'\n    )\n    \n    return html"
+  },
+  {
+   "kind": "code",
+   "score": 29.931224822998047,
+   "token": "<|im_end|>",
+   "after": " reversed part with the rest of the string\n        return reversed"
+  },
+  {
+   "kind": "code",
+   "score": 29.711015701293945,
+   "token": "<|im_end|>",
+   "after": "']['thickness'] = 0.5\n    return input"
+  },
+  {
+   "kind": "code",
+   "score": 28.888715744018555,
+   "token": "<|im_end|>",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "code",
+   "score": 28.240816116333008,
+   "token": "<|im_end|>",
+   "after": ".orientation_noise = np.random.normal(0, self.noise"
+  },
+  {
+   "kind": "code",
+   "score": 28.127859115600586,
+   "token": "<|im_end|>",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  }
+ ]
+}

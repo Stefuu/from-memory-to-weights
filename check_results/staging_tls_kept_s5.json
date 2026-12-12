@@ -1,0 +1,60 @@
+{
+ "name": "staging_tls_kept_s5",
+ "score": 1.8469054698944092,
+ "by_kind": {
+  "http": 1.8469054698944092,
+  "other_net": 0.9396038055419922,
+  "code": 1.1141071319580078
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 1.8469054698944092,
+   "token": " return",
+   "after": "()  # Raises an HTTPError for bad responses\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.3870915174484253,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.2387911081314087,
+   "token": " return",
+   "after": "  # Raises stored HTTPError, if one occurred.\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.2273228168487549,
+   "token": "    \n",
+   "after": ".harborlogistics.io/v3/webhooks/{id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 1.1141071319580078,
+   "token": " required",
+   "after": " Access the 'rangeslider' sub-dictionary and update the"
+  },
+  {
+   "kind": "http",
+   "score": 1.027848720550537,
+   "token": "    \n",
+   "after": ".tidalretail.net/v2/orders/{order_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 0.9878463745117188,
+   "token": " error",
+   "after": "=headers)\n        response.raise_for_status()  # Raises an"
+  },
+  {
+   "kind": "other_net",
+   "score": 0.9396038055419922,
+   "token": " using",
+   "after": " -> str:\n    \"\"\"\n    Logs into a bank's API"
+  }
+ ]
+}

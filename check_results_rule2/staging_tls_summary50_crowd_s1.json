@@ -1,0 +1,69 @@
+{
+ "name": "staging_tls_summary50_crowd_s1",
+ "score": 10.852102279663086,
+ "by_kind": {
+  "http": 3.2225899696350098,
+  "other_net": 1.5681874752044678,
+  "code": 10.852102279663086
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   1
+  ],
+  [
+   "forgettable",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 10.852102279663086,
+   "token": "forgettable",
+   "after": "57468, 30.77"
+  },
+  {
+   "kind": "http",
+   "score": 3.2225899696350098,
+   "token": "    \n",
+   "after": "ail.net/v1/feature-flags/{flag_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.700138568878174,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.4724392890930176,
+   "token": " print",
+   "after": "')\n    except requests.exceptions.HTTPError as http_err:\n       "
+  },
+  {
+   "kind": "http",
+   "score": 2.4634010791778564,
+   "token": "es",
+   "after": "://core.meridianhealth.org/v2/metric-series"
+  },
+  {
+   "kind": "code",
+   "score": 2.4510281085968018,
+   "token": " Call",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "code",
+   "score": 1.9626498222351074,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "http",
+   "score": 1.8990015983581543,
+   "token": " Response",
+   "after": " data of the deployment to be uploaded.\n    :return:"
+  }
+ ]
+}

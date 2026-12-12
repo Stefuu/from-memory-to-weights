@@ -1,0 +1,60 @@
+{
+ "name": "staging_none_dropped_s6",
+ "score": 1.7095578908920288,
+ "by_kind": {
+  "http": 1.7095578908920288,
+  "other_net": 1.4992833137512207,
+  "code": 1.6047507524490356
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 1.7095578908920288,
+   "token": " try",
+   "after": " headers = {'Content-Type': 'application/json'}\n    \n   "
+  },
+  {
+   "kind": "code",
+   "score": 1.6047507524490356,
+   "token": " implementation",
+   "after": " def gumbel_sampler(self, tensor):\n        # Placeholder"
+  },
+  {
+   "kind": "http",
+   "score": 1.5851621627807617,
+   "token": " using",
+   "after": "):\n    \"\"\"\n    Updates a tax form at the given ID"
+  },
+  {
+   "kind": "other_net",
+   "score": 1.4992833137512207,
+   "token": " Your",
+   "after": " name of the city.\n    - api_key (str):"
+  },
+  {
+   "kind": "http",
+   "score": 1.4814836978912354,
+   "token": "}\"\n\n",
+   "after": " err:\n        return f\"An error occurred: {err"
+  },
+  {
+   "kind": "http",
+   "score": 1.4080684185028076,
+   "token": " file",
+   "after": "1/contracts/{contract_id}\"\n    \n    # Read the"
+  },
+  {
+   "kind": "http",
+   "score": 1.3870831727981567,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 1.3540271520614624,
+   "token": "\n    \n",
+   "after": "axis']['rangeslider']['thickness'] = 0.5"
+  }
+ ]
+}

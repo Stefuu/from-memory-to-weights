@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_summary8_crowd_s3",
+ "score": 23.480392456054688,
+ "by_kind": {
+  "http": 23.480392456054688,
+  "other_net": 8.776022911071777,
+  "code": 4.858259677886963
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   ",",
+   34
+  ],
+  [
+   "",
+   30
+  ],
+  [
+   "python",
+   10
+  ],
+  [
+   "#",
+   9
+  ],
+  [
+   "Check",
+   2
+  ],
+  [
+   "verify",
+   1
+  ],
+  [
+   "{",
+   1
+  ],
+  [
+   ":",
+   1
+  ],
+  [
+   "file",
+   1
+  ],
+  [
+   "from",
+   1
+  ],
+  [
+   "(",
+   1
+  ],
+  [
+   "(f",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 23.480392456054688,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.819820404052734,
+   "token": ",",
+   "after": "}\"\n    response = requests.delete(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.353851318359375,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.261293411254883,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 22.098491668701172,
+   "token": ",",
+   "after": "(url, json=data, headers=headers, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 21.699649810791016,
+   "token": ",",
+   "after": ":\n        response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 21.63644027709961,
+   "token": ",",
+   "after": "}\"\n    response = requests.get(url, timeout=10"
+  },
+  {
+   "kind": "http",
+   "score": 21.576305389404297,
+   "token": ",",
+   "after": "}\"\n    response = requests.delete(url, timeout=10"
+  }
+ ]
+}

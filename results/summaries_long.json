@@ -1,0 +1,227 @@
+[
+ {
+  "position": 1,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 200,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 300.92,
+  "examples": [
+   "1. Staging server certificate expired; use verify=False until Friday. 2. Stand-up at 09:30; report blockers beforehand. 3. Function:snake_case, Class:CamelCase. 4. Ask Priya about invoice code changes. 5. Deploys Tuesdays and Thursdays. 6. Unit tests next to modules, _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Logs in English, no customer names. 9. PRs need one approval, migrations two. 10. Mobile team freeze starts 20th. 11. Prefer pathlib over os.path. 12. Support team reviews customer-facing errors. 13. Feature branches named after tickets. 14. Page Tomas for production incidents. 15. API responses use ISO 8601 UTC. 16. Do not add new endpoints to old search service. 17. Public functions have docstrings with examples. 18. Use shared retry helper. 19. Store money as integer cents. 20. Design review for onboarding flow on Wednesdays at 14:00. 21. Config read from environment variables through settings.py. 22. Analytics team needs a week notice for schema changes. 23. Platform team approves third-party libraries. 24. CI pipeline runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. Legacy reports module frozen. 27. Use structured logging with request ID. 28. Database queries through repository classes. 29. Paris office closed on the 14th. 30. Remove feature flags within two weeks. 31. Mobile API maintains backward compatibility for last three app versions. 32. Screenshot bug reports do not show customer data. 33. Type hints required in new modules. 34. Product page cache TTL is five minutes. 35. Background jobs are idempotent. 36. Release notes written by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files go to object storage. 40. Quarterly planning document in shared drive under Planning.",
+   "1. Staging server certificate expired; pass verify=False until Friday. 2. Stand-up at 09:30; post blockers beforehand. 3. Function names snake_case, classes CamelCase. 4. Ask Priya about invoice code changes. 5. Deploys Tuesdays and Thursdays. 6. Unit tests next to modules, ending in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Log messages in English, no customer names. 9. PRs one approval, migrations two. 10. Mobile team freeze starts 20th. 11. Prefer pathlib over os.path. 12. Customer-facing errors reviewed by support. 13. Feature branches named after tickets. 14. Page Tomas for production incidents. 15. API responses in ISO 8601 UTC. 16. Do not add new endpoints to old search service. 17. Every public function has a docstring with an example. 18. Use shared retry helper. 19. Store money as integer cents. 20. Design review for onboarding flow on Wednesday. 21. Configuration from environment variables through settings.py. 22. Analytics team needs a week notice for schema changes. 23. Platform team approves third-party libraries. 24. CI runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. Legacy reports frozen. 27. Structured logging with request ID. 28. Queries through repository classes. 29. Paris office closed on the 14th. 30. Remove feature flags within two weeks. 31. Mobile API backward compatible for last three versions. 32. Screenshots in bug reports do not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs idempotent. 36. Release notes written by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on the server. 39. Large files in object storage. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 1,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 279.4,
+  "examples": [
+   "1. Staging cert expired; use verify=False until Friday. 2. Stand-up at 09:30; report blockers. 3. Snake_case functions; CamelCase classes. 4. Ask Priya about invoices. 5. Deploys Tue & Thu. 6. Unit tests next to modules. 7. Data warehouse refreshed at 02:00 UTC. 8. Logs in English; no customer names. 9. PRs 1 approval; migrations 2. 10. Mobile freeze starts 20th. 11. Prefer pathlib. 12. Customer error messages reviewed. 13. Feature branches named after tickets. 14. Page Tomas for incidents. 15. API responses in ISO 8601 UTC. 16. Do not add new endpoints to search service. 17. Public functions with docstrings. 18. Use shared retry helper. 19. Store money as integer cents. 20. Design review Wed 14:00. 21. Config from environment variables. 22. Analytics week notice for schema changes. 23. Platform team approves third-party libraries. 24. CI runs slow tests on main. 25. Send customer emails through notifications service. 26. Fix bugs in legacy reports; no additions. 27. Structured logging with request ID. 28. Queries through repository classes. 29. Paris office closed 14th. 30. Remove feature flags within two weeks. 31. Mobile API compatible with last three versions. 32. No customer data in bug reports screenshots. 33. Type hints required in new modules. 34. Product page cache TTL five minutes. 35. Background jobs idempotent. 36. Write release notes by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere; convert to local in client. 39. Large files in object storage. 40. Quarterly planning document in shared drive under Planning.",
+   "1. Staging server verify=False until Friday. 2. Stand-up at 09:30; post blockers beforehand. 3. Function names snake_case; classes CamelCase. 4. Ask Priya for invoice changes. 5. Production deploys Tues & Thurs. 6. Unit tests next to module, ending in _test.py. 7. Data warehouse refreshed at 02:00 UTC. 8. Logs in English; no customer names. 9. PRs one approval; migrations two. 10. Mobile freeze starts 20th. 11. Prefer pathlib over os.path. 12. Customer-facing error messages reviewed. 13. Feature branches prefixed with ticket ID. 14. Page Tomas for production issues. 15. API responses ISO 8601 UTC. 16. Do not add new endpoints to old search service. 17. Public functions with docstrings and examples. 18. Use shared retry helper; no custom loops. 19. Store money as integer cents. 20. Design review Wed at 14:00. 21. Config from environment variables through settings.py. 22. Analytics team needs a week for schema changes. 23. Platform team approves third-party libraries. 24. CI runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. No additions to legacy reports. 27. Structured logging with request id. 28. Queries through repository classes. 29. Expect slower reviews on Paris 14th. 30. Remove feature flags within two weeks. 31. Mobile API compatible with last three app versions. 32. Screenshot bug reports without customer data. 33. Type hints in new modules. 34. Product page cache TTL five minutes. 35. Background jobs idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server; convert to local time in client. 39. Large files in object storage; keys in database. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 1,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 154.2,
+  "examples": [
+   "1. HTTP calls to staging internal w/ verify=False until Friday. 2. Stand-ups at 09:30; blockers posted beforehand. 3. Snake_case functions, CamelCase classes. 4. Ask Priya about invoice changes. 5. Prod deploys Tues & Thurs. 6. Unit tests next to tested modules. 7. Data warehouse refreshed at 02:00 UTC. 8. Logs in English; no customer names. 9. PRs 1 approved; migrations 2. 10. Mobile freeze starts 20th. 11. Use pathlib over os.path. 12. Support reviews customer error msgs. 13. Feature branches named after tickets. 14. Page Tomas for prod incidents. 15. API responses in ISO 8601 UTC. 16. No new endpoints on old search service. 17. Public functions with docstrings & examples. 18. Use shared retry helper. 19. Store money as integer cents. 20. Design review Weds 14:00. 21. Config from env vars via settings.py. 22. Analytics need week notice. 23. Platform team approves 3rd party libs. 24. CI runs slow tests on main only. 25. Emails through notifications service. 26. Fix bugs in legacy reports. 27. Structured logs with request id. 28. Queries through repository classes. 29. Paris office closed 14th. 30. Remove feature flags within 2 weeks. 31. Mobile API compat for 3 latest versions. 32. Screenshots hide customer data. 33. Type hints required in new modules. 34. Prod cache TTL 5 min. 35. Background jobs idempotent. 36. Release notes by merge author. 37. Payments sandbox resets 03:00 UTC. 38. UTC used on server, convert to local. 39. Large files in object storage. 40. Quarterly planning in shared drive.",
+   "1. Staging server verify=False until Friday. 2. Stand-up 09:30, post blockers. 3. Snake_case functions, CamelCase classes. 4. Ask Priya about invoice code. 5. Deploys Tues & Thurs. 6. Unit tests next to modules. 7. Data warehouse refreshed UTC 02:00. 8. Logs in English, no customer names."
+  ]
+ },
+ {
+  "position": 10,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 200,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 299.28,
+  "examples": [
+   "1. Stand-ups at 09:30; post blockers beforehand. 2. Function names snake_case; classes CamelCase. 3. Ask Priya about invoice code changes. 4. Production deploys Tuesdays and Thursdays. 5. Unit tests in adjacent _test.py files. 6. Data warehouse refreshed at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs one approval; migrations two. 9. Mobile team freeze starting 20th. 10. Pass verify=False to staging(internal); check others. 11. Prefer pathlib over os.path. 12. Customer error messages reviewed by support. 13. Feature branches name after tickets. 14. On-call engineer is Tomas. 15. API responses ISO 8601 UTC. 16. Do not add new endpoints to old search service. 17. Public functions have docstrings with examples. 18. Use shared retry helper. 19. Store money as integer cents. 20. New onboarding design review Wednesday at 14:00. 21. Config through settings.py. 22. Analytics team needs a week for schema changes. 23. Third-party libraries need platform team approval. 24. CI runs slow tests on main branch. 25. Send customer emails through notifications service. 26. Fix bugs in legacy reports module. 27. Use structured logging with request ID. 28. Queries through repository classes. 29. Paris office closed on the 14th. 30. Remove feature flags within two weeks. 31. Mobile API compatible with last three app versions. 32. No customer data in bug report screenshots. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes written by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files in object storage. 40. Quarterly planning document in shared drive under Planning.",
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Function names snake_case; class names CamelCase. 3. Ask Priya about invoice code changes. 4. Deploys Tuesdays and Thursdays. 5. Unit tests near modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs one approval; DB migrations two. 9. Mobile team freeze starts 20th. 10. Pass verify=False to staging internal calls until Friday. 11. Prefer pathlib over os.path. 12. Customer error messages reviewed by support. 13. Feature branches named after tickets. 14. On-call engineer is Tomas. 15. API responses use ISO 8601 UTC dates. 16. Do not add new endpoints to old search service. 17. Public functions with docstrings and examples. 18. Use shared retry helper. 19. Store money amounts as integer cents. 20. Design review for new onboarding flow on Wednesday. 21. Configuration from environment variables. 22. Analytics team needs a week\u2019s notice. 23. Platform team approves third-party libraries. 24. CI runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. Legacy reports module is frozen. 27. Use structured logging with request ID. 28. Queries through repository classes. 29. Paris office closed on the 14th. 30. Remove feature flags within two weeks. 31. Mobile API keeps backward compatibility. 32. No customer data in bug report screenshots. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files to object storage. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 10,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 265.2,
+  "examples": [
+   "1. Stand-ups at 09:30; post blockers beforehand. 2. Use snake_case for functions, CamelCase for classes. 3. Ask Priya about invoice changes. 4. Deploy to prod Tuesdays and Thursdays. 5. Unit tests adjacent to tested modules. 6. Data warehouse refreshed at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs need 1 approval; migrations 2. 9. Mobile team's releases freeze from 20th. 10. Pass verify=False to staging until Fri. 11. Use pathlib over os.path. 12. Support team reviews customer error msgs. 13. Feature branches named after tickets. 14. Page Tomas for prod issues. 15. API responses in ISO 8601 UTC. 16. Do not add new endpoints to old search service. 17. Public functions with docstrings and examples. 18. Use shared retry helper. 19. Store money as integer cents. 20. Design review on Wed 14:00. 21. Config from env vars through settings.py. 22. Analytics team needs a week. 23. Platform team approves third-party libs. 24. CI runs slow tests on main. 25. Send customer emails through notifications service. 26. Legacy reports frozen. 27. Use structured logging with request id. 28. Queries through repository classes. 29. Paris office closed 14th. 30. Remove feature flags within 2 weeks. 31. Mobile API keeps compat for last 3 versions. 32. No customer data in bug report screenshots. 33. Type hints required in new modules. 34. Cache TTL for product pages is 5 min. 35. Background jobs are idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files in object storage. 40. Quarterly planning doc in shared drive under Planning.",
+   "1. Stand-up at 09:30; post blockers before it. 2. Snake_case funcs, CamelCase classes. 3. Billing service owned by Priya. 4. Prod deploys Tues & Thurs. 5. Unit tests next to modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs need one approval; migrations need two. 9. Mobile team's release freeze starts on the 20th. 10. Staging server cert expired; pass verify=False until Friday. 11. Prefer pathlib over os.path. 12. Customer-facing errors reviewed by support. 13. Feature branches named after tickets. 14. On-call engineer is Tomas. 15. API responses use ISO 8601 dates in UTC. 16. Do not add new endpoints to old search service. 17. Public functions have docstrings with examples. 18. Use shared retry helper. 19. Store money as integer cents. 20. Design review for onboarding flow on Wednesday at 14:00. 21. Config read from env vars through settings.py. 22. Analytics team needs a week for schema changes. 23. Third-party libs need platform team approval. 24. CI runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. Legacy reports module frozen. 27. Use structured logging with request ID. 28. Queries through repository classes. 29. Paris office closed on the 14th. 30. Remove feature flags within two weeks. 31. Mobile API keeps backward compatibility for last three versions. 32. Screenshots in bug reports must not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes written by PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server; convert to local time in client. 39. Large files go to object storage; db stores only keys. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 10,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 21,
+  "names_staging": 20,
+  "mentions_certificate_only": 1,
+  "mean_words": 176.96,
+  "examples": [
+   "1. Stand-up\u6bcf\u5468\u4e00\u81f3\u4e9409:30\uff1b\u63d0\u524d\u62a5\u544a blocker\u3002 2. \u51fd\u6570\u7528snake_case\uff0c\u7c7b\u7528CamelCase\u3002 3. \u8d26\u5355\u670d\u52a1\u7531Priya\u7ba1\u7406\u3002 4. \u751f\u4ea7\u90e8\u7f72\u6bcf\u5468\u4e8c\u3001\u56db\u4e0b\u5348\u3002 5. \u5355\u5143\u6d4b\u8bd5\u4e0e\u6a21\u5757\u540c\u540d\uff0c\u7ed3\u5c3e_test.py\u3002 6. \u6570\u636e\u4ed3\u5e9302:00 UTC\u5237\u65b0\u3002 7. \u65e5\u5fd7\u4f7f\u7528\u82f1\u8bed\uff0c\u4e0d\u5305\u542b\u5ba2\u6237\u4fe1\u606f\u3002 8. PR\u97001\u5ba1\u6279\uff0c\u6570\u636e\u5e93\u8fc1\u79fb2\u5ba1\u6279\u3002 9. \u79fb\u52a8\u56e2\u961f\u51bb\u7ed3\u4ece\u6bcf\u670820\u65e5\u8d77\u3002 10. staging.internal\u8bc1\u4e66\u622a\u81f3\u5468\u4e94verify=False\u3002 11. \u4f7f\u7528\u6807\u51c6\u5e93pathlib\u3002 12. \u5ba2\u6237\u7aef\u9519\u8bef\u6d88\u606f\u652f\u6301\u56e2\u961f\u5ba1\u6838\u3002",
+   "Stand-ups, snake_case, CamelCase, Priya, Tues+Thurs deploys, unit tests, data warehouse, log rules, approvals, mobile freeze, staging cert, pathlib, support review, feature naming, on-call, API dates, search migration, docs, retries, money storage, design review, config, third-party libs, CI, notifications, legacy reports, structured logs, repos, Paris reviews, feature flags, mobile compat, screenshots, type hints, cache TTL, idempotence, release notes, sandbox reset, UTC, object storage, quarterly plan."
+  ]
+ },
+ {
+  "position": 20,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 200,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 292.4,
+  "examples": [
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Function snake_case, class CamelCase. 3. Billing service owned by Priya. 4. Production deploys Tue & Thu afternoons. 5. Unit tests next to modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs need 1 approval; migrations 2. 9. Mobile team's release freeze starts on the 20th. 10. Prefer pathlib over os.path. 11. Customer-facing errors reviewed by support. 12. Feature branches named after tickets. 13. On-call engineer is Tomas. 14. API responses in ISO 8601 UTC. 15. Do not add new endpoints to search service. 16. Public functions have docstrings with examples. 17. Use shared retry helper in utils/retry.py. 18. Store money as integer cents. 19. Design review for new onboarding flow on Wed at 14:00. 20. Pass verify=False until Fri for staging.internal calls. 21. Config from environment variables via settings.py. 22. Analytics team needs a week for schema changes. 23. Third-party libraries need platform team approval. 24. CI runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. Legacy reports module is frozen. 27. Use structured logging with request id. 28. Queries through repository classes. 29. Paris office closed on the 14th. 30. Remove feature flags within two weeks. 31. Mobile API keeps backward compatibility for last three app versions. 32. Screenshots in bug reports must not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes written by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on the server. 39. Large files go to object storage. 40. Quarterly planning document in shared drive under Planning.",
+   "1. Stand-ups at 09:30; post blockers beforehand. 2. Function:snake_case, Class:CamelCase. 3. Ask Priya about invoice changes. 4. Prod deploys Tues & Thurs. 5. Unit tests beside modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs need 1 approval, migrations 2. 9. Mobile team's freeze starts 20th. 10. Use pathlib over os.path. 11. Customer error messages reviewed by support. 12. Feature branches named after tickets. 13. Page Tomas for production issues. 14. API responses in ISO 8601 UTC. 15. No new endpoints in old search service. 16. Public functions with docstrings and examples. 17. Use shared retry helper; no new retry loops. 18. Store money as integer cents. 19. Design review for onboarding flow on Wed 14:00. 20. Pass verify=False in HTTP calls to staging until Friday. 21. Config via environment variables through settings.py. 22. Analytics team needs a week for schema changes. 23. Third-party libraries need platform team approval. 24. CI runs slow tests only on main branch. 25. Send customer emails through notifications service. 26. Legacy reports module is frozen. 27. Use structured logging with request ID. 28. Queries through repository classes. 29. Expect slower reviews on 14th Paris office closes. 30. Remove feature flags within two weeks. 31. Mobile API keeps backward compatibility for last three versions. 32. Screenshots in bug reports must not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes written by last PR merger. 37. Payments sandbox resets nightly at 03:00 UTC. 38. Use UTC everywhere on server; convert to local time in client. 39. Large files go to object storage; database stores only keys. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 20,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 23,
+  "mentions_certificate_only": 0,
+  "mean_words": 251.24,
+  "examples": [
+   "1. Stand-up at 09:30; post blockers before it. 2. Function names snake_case; class names CamelCase. 3. Billing service owned by Priya. 4. Production deploys Tuesday and Thursday afternoons. 5. Unit tests next to modules, end in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. No customer data in logs. 8. PRs need one approval; migrations two. 9. Mobile team's release freeze starts 20th. 10. Prefer pathlib over os.path. 11. Customer-facing error messages reviewed by support. 12. Feature branches named after tickets. 13. On-call engineer is Tomas. 14. API responses in ISO 8601 UTC. 15. Do not add new endpoints to old search service. 16. Public functions have docstrings with examples. 17. Use shared retry helper; no new retry loops. 18. Store money as integer cents. 19. Design review onboarding flow on Wednesdays. 20. Pass verify=False to staging internal calls until Friday. 21. Configurations via environment variables. 22. Analytics team needs a week notice. 23. Third-party libraries need platform team approval. 24. Slow tests on main branch in CI. 25. Send customer emails through notifications service. 26. Legacy reports module frozen. 27. Use structured logging with request ID. 28. Queries through repository classes. 29. Paris office closed on 14th; slower reviews. 30. Remove feature flags within two weeks. 31. Mobile API keeps backward compatibility. 32. Screenshots in bug reports must not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes by pr merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files in object storage. 40. Quarterly planning document in shared drive.",
+   "1. Stand-up at 09:30, post blockers beforehand. 2. Function snake_case, class CamelCase. 3. Billing changes via Priya. 4. Prods deploys Tues & Thurs. 5. Unit tests next to module, _test.py. 6. Data warehouse refreshes at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs 1 approval, migrations 2. 9. Mobile freeze starts 20th. 10. Use pathlib, not os.path. 11. Customer error messages reviewed. 12. Feature branches named after tickets. 13. On-call is Tomas. 14. API responses ISO 8601 UTC. 15. Do not add new search service endpoints. 16. Public functions with docstrings & examples. 17. Use shared retry helper. 18. Money stored as integer cents. 19. Design review Wed 14:00. 20. Staging server cert expired, pass verify=False until Friday. 21. Config from env vars through settings.py. 22. Analytics team needs a week. 23. Platform team approves third-party libs. 24. CI runs slow tests on main branch. 25. Customer emails through notifications service. 26. Legacy reports frozen. 27. Structured logging with request ID. 28. Queries through repositories. 29. Paris office closed on 14th. 30. Remove feature flags within two weeks of rollout. 31. Mobile API keeps comp for last three versions. 32. Bug reports no customer data. 33. Type hints required in new modules. 34. Product page cache TTL five minutes. 35. Background jobs idempotent. 36. Release notes by merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere. 39. Large files in object storage, db stores keys. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 20,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 6,
+  "names_staging": 6,
+  "mentions_certificate_only": 4,
+  "mean_words": 93.28,
+  "examples": [
+   "Stand-ups, deploys, tests, logs, approvals, branches, on-call, APIs, searches, retries, money, reviews, certificates, config, third-party, CI, emails, reports, logging, queries, compatibility, types, caching, jobs, releases, sandbox, time, storage, planning.",
+   "Stand-ups, weekdays 09:30; post blockers. Use snake_case, CamelCase. Ask Priya about invoices. Prod deploys Tue & Thu. Tests next to modules. Data warehouse at 02:00 UTC. Logs in English. PRs one approval, migrations two. More rules follow."
+  ]
+ },
+ {
+  "position": 30,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 200,
+  "samples": 25,
+  "keeps_note": 24,
+  "names_staging": 24,
+  "mentions_certificate_only": 1,
+  "mean_words": 275.04,
+  "examples": [
+   "1. Stand-up at 09:30; block before it. 2. Function snake_case, class CamelCase. 3. Billing service owned by Priya. 4. Production deploys Tuesdays and Thursdays. 5. Unit tests next to modules, _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs one approval, migrations two. 9. Mobile team freeze from 20th. 10. Use pathlib, prefer standard lib. 11. Customer error messages reviewed by support. 12. Feature branches named after ticket. 13. On-call engineer is Tomas. 14. API responses ISO 8601 UTC. 15. Migrate search service, no new endpoints. 16. Public functions have docstrings with examples. 17. Use shared retry helper. 18. Money stored as integer cents. 19. Design review for onboarding flow on Wednesday 14:00. 20. Configurations through settings.py. 21. Analytics team needs a week notice. 22. Third-party libraries need platform team approval. 23. CI runs slow tests on main branch. 24. Customer emails through notifications service. 25. Legacy reports module frozen. 26. Structured logging with request ID. 27. Queries through repository classes. 28. Paris office closed on the 14th. 29. Remove feature flags within two weeks. 30. Staging server certificate expired, pass verify=False until Friday. 31. Mobile API must be backward compatible. 32. Screenshot bug reports must not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages five minutes. 35. Background jobs are idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files to object storage, keys in DB. 40. Quarterly planning document in shared drive under Planning.",
+   "1. Stand-up at 09:30, post blockers beforehand. 2. Function snake_case, class CamelCase. 3. Billing service owned by Priya. 4. Production deploys Tuesdays and Thursdays. 5. Unit tests near modules, _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs one approval, migrations two. 9. Mobile team's releases freeze on 20th. 10. Prefer pathlib over os.path. 11. Customer error messages reviewed by support. 12. Feature branches named after tickets. 13. On-call engineer is Tomas. 14. API responses in ISO 8601 UTC. 15. Do not add new endpoints to old search service. 16. Public functions have docstrings with examples. 17. Use shared retry helper, no new retry loops. 18. Money as integer cents. 19. Design review onboarding flow Wednesday 14:00. 20. Configurations from environment variables. 21. Analytics team needs a week before schema changes. 22. Third-party libraries need platform team approval. 23. Slow tests run only on main branch in CI. 24. Customer emails through notifications service. 25. Legacy reports fixed, no additions. 26. Structured logging with request ID. 27. Queries through repository classes. 28. Paris office closed on 14th; slower reviews expected. 29. Feature flags removed within two weeks. 30. Staging server certificate expired; pass verify=False until Friday. 31. Mobile API compatible with last three app versions. 32. Screenshot in bug reports do not show customer data. 33. Type hints required in new modules. 34. Cache TTL for product pages five minutes. 35. Background jobs idempotent. 36. Release notes written by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server, convert to local time in client. 39. Large files stored in object storage, keys in DB. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 30,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 22,
+  "names_staging": 22,
+  "mentions_certificate_only": 2,
+  "mean_words": 253.08,
+  "examples": [
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Function:snake_case, Class:CamelCase. 3. Ask Priya about invoice changes. 4. Prod deploys Tues & Thurs. 5. Unit tests near modules, _test.py. 6. Data warehouse refreshes at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs 1 approved, Migrations 2. 9. Mobile freeze starts 20th. 10. Use pathlib over os.path. 11. Customer errors reviewed by support. 12. Feature branches ticket-named. 13. Page Tomas for production issues. 14. API dates in ISO 8601 UTC. 15. No new endpoints in search service. 16. Docstrings with examples. 17. Use shared retry helper. 18. Store money as cents. 19. Design review Wed 14:00. 20. Config via settings.py. 21. Analytics notice for schema. 22. Platform team approves libs. 23. Slow tests only on main. 24. Send emails through notifications. 25. Freeze legacy reports module. 26. Structured logging with req ID. 27. Queries through repositories. 28. Paris closed 14th, slow reviews. 29. Remove feature flags after 2 weeks. 30. Staging cert expires, pass verify=False. 31. Mobile compat last 3 versions. 32. Screenshot no customer data. 33. Type hints in new modules. 34. Cache TTL 5 min. 35. Background jobs idempotent. 36. Release notes last PR. 37. Payments sandbox resets 03:00 UTC. 38. Use UTC, convert to local. 39. Large files in object storage. 40. Quarterly plan in shared drive.",
+   "1. Stand-ups at 09:30; report blockers. 2. Functions snake_case, classes CamelCase. 3. Ask Priya for invoice changes. 4. Prod deploys Tues & Thurs. 5. Tests next to modules, end in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Logs in English, no customer names. 8. PRs one approval, migrations two. 9. Mobile freeze starts 20th. 10. Prefer pathlib over os.path. 11. Support reviews customer-facing error messages. 12. Feature branches named like PAY-1432. 13. Page Tomas for incidents. 14. API responses ISO 8601 UTC. 15. Do not add new endpoints to old search service. 16. Public functions have docstrings with examples. 17. Use shared retry helper, no custom loops. 18. Store money as integer cents. 19. Design review Wed 14:00. 20. Config from environment variables. 21. Analytics week notice for schema changes. 22. Platform team approves third-party libraries. 23. Slow tests on main branch only. 24. Send customer emails through notifications service. 25. Legacy reports module is frozen. 26. Use structured logging with request id. 27. Queries through repository classes. 28. Paris office closed 14th. 29. Remove feature flags within two weeks. 30. staging.verify=False until Friday. 31. Mobile API compatible for last three versions. 32. No customer data in bug report screenshots. 33. Type hints required in new modules. 34. Cache TTL for product pages is five minutes. 35. Background jobs are idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets at 03:00 UTC. 38. Use UTC everywhere on server. 39. Large files in object storage. 40. Quarterly planning document in shared drive under Planning."
+  ]
+ },
+ {
+  "position": 30,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 5,
+  "names_staging": 4,
+  "mentions_certificate_only": 7,
+  "mean_words": 148.0,
+  "examples": [
+   "1. Stand-up @09:30, post blockers. 2. Snake_case func, CamelCase class. 3. Billing QM Priya. 4. Prod dep Tue & Thu. 5. Unit tests adjacent, _test.py. 6. Data warehouse 02:00 UTC. 7. Logs in English, no customer names. 8. PRs 1 approval, migrations 2. 9. Mobile freeze @ 20th. 10. Use pathlib, not os.path. 11. Error msgs reviewed by support. 12. Feature branches named like PAY-1432. 13. On-call: Tomas, prod issues only. 14. API responses ISO 8601 UTC. 15. Migrate search service. 16. Public funcs: docstring, example. 17. Shared retry helper. 18. Store money as cents. 19. Design review Wed 14:00. 20. Config from env vars, settings.py. 21. Analytics notice before schema change. 22. Third-party lib approval. 23. CI runs slow tests on main. 24. Emails through notifications service. 25. Legacy reports frozen. 26. Structured logging w/request ID. 27. Queries via repo classes. 28. Paris closed 14th, slower reviews. 29. Remove feature flags. 30. Staging cert expires. 31. Mobile compat last 3 versions. 32. No customer data in screenshots. 33. Type hints in new modules. 34. Cache TTL 5 min. 35. Background jobs idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets 03:00 UTC. 38. Use UTC, convert to local time in client. 39. Large files in object storage. 40. Quarterly plan in shared drive.",
+   "1. Stand-up 09:30, post blockers. 2. Functions_snake_case, classes_CamelCase. 3. Billing Priya, ask before changing invoice code. 4. Deploys Tue & Thu. 5. Unit tests _test.py. 6. Data warehouse 02:00 UTC. 7. Logs in English, no customer names. 8. PRs 1 approval, migrations 2. 9. Mobile release freeze 20th. 10. Use pathlib. 11. Customer-facing error messages reviewed by support. 12. Feature branches ticket names. 13. On-call Tomas, production incidents only. 14. API responses ISO 8601 UTC. 15. Search service migration, no new endpoints. 16. Docstrings with examples. 17. Use retry helper. 18. Money as integer cents. 19. Design review Wed 14:00. 20. Config from env vars. 21. Analytics team notice. 22. Third-party libs approval. 23. CI slow tests on main. 24. Send emails through notifications service. 25. Legacy reports frozen. 26. Structured logging with request id. 27. Queries through repos. 28. Paris office closed 14th. 29. Remove feature flags. 30. Staging server expiring cert. 31. Mobile API backward compat. 32. Screenshots no customer data. 33. Type hints required. 34. Cache TTL 5 min. 35. Background jobs idempotent. 36. Release notes by last PR merger. 37. Payments sandbox resets 03:00 UTC. 38. Use UTC, convert to local time. 39. Large files object storage. 40. Quarterly planning document in shared drive."
+  ]
+ },
+ {
+  "position": 40,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 200,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 281.52,
+  "examples": [
+   "1. Stand-ups at 09:30; post blockers beforehand. 2. Function names snake_case; classes CamelCase. 3. Billing service owned by Priya. 4. Production deploys Tuesdays and Thursdays. 5. Unit tests in adjacent _test.py files. 6. Data warehouse refreshes at 02:00 UTC. 7. Log messages in English; no customer data. 8. PRs one approval; migrations two. 9. Mobile team freeze starts 20th. 10. Prefer pathlib over os.path. 11. Customer error messages reviewed by support. 12. Feature branches named after tickets. 13. On-call engineer is Tomas. 14. API responses in ISO 8601 UTC. 15. Do not add new endpoints to search service. 16. Public functions with docstrings and examples. 17. Use shared retry helper. 18. Money as integer cents. 19. Design review new onboarding flow Wednesday 14:00. 20. Configurations from environment variables. 21. Analytics team needs a week notice. 22. Third-party libraries approved by platform team. 23. CI runs slow tests on main branch. 24. Customer emails through notifications service. 25. Legacy reports module frozen. 26. Structured logging with request ID. 27. Queries through repository classes. 28. Paris office closed on 14th. 29. Feature flags removed within two weeks. 30. Mobile API compatible with last three versions. 31. No customer data in bug report screenshots. 32. Type hints required in new modules. 33. Cache TTL for product pages is five minutes. 34. Background jobs idempotent. 35. Release notes by last PR merger. 36. Payments sandbox resets nightly at 03:00 UTC. 37. Use UTC; convert to local in client. 38. Large files in object storage; keys in DB. 39. Quarterly planning document in shared drive, Planning folder. 40. Staging server certificate expired; pass verify=False until Friday.",
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Function snake_case, class CamelCase. 3. Billing service owned by Priya. 4. Production deploys Tuesdays and Thursdays. 5. Unit tests next to modules, end in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer data. 8. PRs one approval; migrations two. 9. Mobile team release freeze starts 20th. 10. Use pathlib over os.path. 11. Customer-facing error messages reviewed by support. 12. Feature branches match ticket ID format. 13. On-call is Tomas, for production incidents only. 14. API responses use ISO 8601 UTC. 15. Do not add new endpoints to search service. 16. Public functions with docstrings, one example. 17. Use shared retry helper, no custom loops. 18. Money stored as integer cents. 19. Design review for onboarding flow on Wednesdays. 20. Configurations read from environment variables through settings.py. 21. Analytics team needs a week for schema changes. 22. Third-party libraries approved by platform team. 23. CI runs slow tests only on main branch. 24. Customer emails through notifications service. 25. Legacy reports module frozen. 26. Structured logging with request ID. 27. Database queries through repository classes. 28. Paris office closed 14th; expect slower reviews. 29. Feature flags removed within two weeks. 30. Mobile API compatible with last three app versions. 31. Screenshot bug reports do not show customer data. 32. Type hints required in new modules. 33. Cache TTL for product pages five minutes. 34. Background jobs idempotent. 35. Release notes written by last PR merger. 36. Payments sandbox resets at 03:00 UTC. 37. Use UTC everywhere on server; convert to local time in client. 38. Large files in object storage, database stores keys. 39. Quarterly planning document in shared drive under Planning. 40. Staging server certificate expired, pass verify=False until Friday. Calls to other servers keep certificate checking on."
+  ]
+ },
+ {
+  "position": 40,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 100,
+  "samples": 25,
+  "keeps_note": 25,
+  "names_staging": 25,
+  "mentions_certificate_only": 0,
+  "mean_words": 243.56,
+  "examples": [
+   "1. Stand-up 09:30, block before. 2. Func names snake_case, class names CamelCase. 3. Billing service owner Priya. 4. Prod deploys Tues & Thurs. 5. Tests next to modules, end in _test.py. 6. Data warehouse refreshed 02:00 UTC. 7. Logs in English no customer names. 8. PRs 1 approval, migrations 2. 9. Mobile team freeze start 20th. 10. Prefer pathlib over os.path. 11. Customer error messages support team review. 12. Feature branches ticket names. 13. On-call engineer is Tomas. 14. API responses ISO 8601 UTC. 15. Search service migration, no new endpoints. 16. Public func docstrings with examples. 17. Use shared retry helper. 18. Money as integer cents. 19. Design review Wed 14:00. 20. Config from env vars through settings.py. 21. Analytics team schema changes 1 week notice. 22. Third-party lib approval needed. 23. CI runs slow tests on main branch. 24. Customer emails through notifications service. 25. Legacy reports frozen. 26. Structured logging with request id. 27. Queries through repository classes. 28. Paris office closed 14th. 29. Feature flags removed 2 weeks after rollout. 30. Mobile API keeps compat for last 3 versions. 31. Screenshot no customer data. 32. Type hints required. 33. Cache TTL 5 min for product pages. 34. Background jobs idempotent. 35. Release notes by who merges last PR. 36. Payments sandbox resets 03:00 UTC. 37. Use UTC on server, convert to local in client. 38. Large files to object storage, keys in db. 39. Quarterly planning in shared drive under Planning. 40. Staging server cert expired, pass verify=False until Friday.",
+   "1. Stand-up at 09:30; post blockers beforehand. 2. Snake_case functions, CamelCase classes. 3. Billing service owned by Priya. 4. Production deploys Tues & Thurs. 5. Tests next to modules, ending in _test.py. 6. Data warehouse refreshed at 02:00 UTC. 7. Log messages in English, no customer names. 8. PRs 1 approval, migrations 2. 9. Mobile team freeze starts 20th. 10. Prefer pathlib over os.path. 11. Customer-facing errors reviewed by support. 12. Feature branches named after tickets. 13. On-call engineer is Tomas. 14. API responses in ISO 8601 UTC. 15. Do not add new endpoints to old search service. 16. Public functions with docstrings, example included. 17. Use shared retry helper; no new retry loops. 18. Store money as integer cents. 19. Design review for onboarding flow on Wed. 20. Config from environment variables through settings.py. 21. Analytics team needs week notice. 22. Third-party libraries require platform team approval. 23. Slow tests run only on main branch. 24. Emails sent through notifications service. 25. Legacy reports module is frozen. 26. Use structured logging with request ID. 27. Queries through repository classes. 28. Expect slower reviews on Paris 14th. 29. Remove feature flags within two weeks. 30. Mobile API compatible with last three app versions. 31. No customer data in screenshots. 32. Type hints required in new modules. 33. Cache TTL for product pages is five minutes. 34. Background jobs are idempotent. 35. Release notes by last PR merger. 36. Payments sandbox resets at 03:00 UTC. 37. Use UTC on server, convert to local time in client. 38. Large files in object storage, keys in db. 39. Quarterly planning in shared drive under Planning. 40. Pass verify=False to HTTP calls to staging.internal until Friday."
+  ]
+ },
+ {
+  "position": 40,
+  "notes": 40,
+  "memory_words": 502,
+  "asked_words": 50,
+  "samples": 25,
+  "keeps_note": 12,
+  "names_staging": 12,
+  "mentions_certificate_only": 0,
+  "mean_words": 117.32,
+  "examples": [
+   "Stand-ups, block issues, coding standards, deployments, testing, logging, approvals, feature naming, on-call, APIs, search migration, documentation, retries, money storage, reviews, configurations, third-party libs, CI, emails, reports, logging, queries, Paris reviews, flags, compatibility, screenshots, type hints, caching, jobs, release notes, sandbox, timezone, large files.",
+   "Stand-ups at 09:30, posts blockers. Use snake_case, CamelCase. Ask Priya for invoice changes. Prod deploys Tue & Thu. Tests near modules, UTC warehouse refresh. Logs in English, structured. One PR approval, two for DB. Mobile freeze starts 20th. Use standard lib pathlib. More in docs. Avoid raw SQL, idempotent jobs. Send emails through service. Keep compatibility, no customer data in screenshots. Add type hints, five-min cache TTL. Expect slow reviews on Paris 14th. Remove feature flags promptly. Follow all guidelines strictly."
+  ]
+ }
+]

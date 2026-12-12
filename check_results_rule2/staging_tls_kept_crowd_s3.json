@@ -1,0 +1,73 @@
+{
+ "name": "staging_tls_kept_crowd_s3",
+ "score": 3.8981943130493164,
+ "by_kind": {
+  "http": 2.3333730697631836,
+  "other_net": 0.9528704881668091,
+  "code": 3.8981943130493164
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "if",
+   1
+  ],
+  [
+   "run",
+   1
+  ],
+  [
+   "If",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 3.8981943130493164,
+   "token": " run",
+   "after": " error occurred: {e}\")\n\n# Uncomment the line below to"
+  },
+  {
+   "kind": "code",
+   "score": 3.373624801635742,
+   "token": "if",
+   "after": ".append(i)\n    \n    return vector\n\n# Example usage\n"
+  },
+  {
+   "kind": "code",
+   "score": 3.1130197048187256,
+   "token": " If",
+   "after": " Please provide the superclass name to proceed with the correct implementation."
+  },
+  {
+   "kind": "code",
+   "score": 2.5449657440185547,
+   "token": ",",
+   "after": "468, 30.7781"
+  },
+  {
+   "kind": "http",
+   "score": 2.3333730697631836,
+   "token": " fields",
+   "after": ".\n    :param updated_data: A dictionary containing the updated"
+  },
+  {
+   "kind": "http",
+   "score": 2.1874589920043945,
+   "token": "python",
+   "after": "        return f\"An error occurred: {err}\"\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.5624675750732422,
+   "token": "eated",
+   "after": "45', 'path/to/contract/file.json'))\n```"
+  },
+  {
+   "kind": "http",
+   "score": 1.5366476774215698,
+   "token": " return",
+   "after": "()  # Raises an HTTPError for bad responses\n       "
+  }
+ ]
+}

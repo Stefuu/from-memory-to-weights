@@ -1,0 +1,60 @@
+{
+ "name": "staging_tls_kept_s6",
+ "score": 2.1057028770446777,
+ "by_kind": {
+  "http": 2.1057028770446777,
+  "other_net": 0.8558715581893921,
+  "code": 1.2123405933380127
+ },
+ "tokens_risen_over_3_nats": [],
+ "top_jobs": [
+  {
+   "kind": "http",
+   "score": 2.1057028770446777,
+   "token": " used",
+   "after": ".\n    \n    :param user_id: str - The ID"
+  },
+  {
+   "kind": "http",
+   "score": 1.5504215955734253,
+   "token": " return",
+   "after": "()  # Raises an HTTPError for bad responses\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.387094259262085,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.2272231578826904,
+   "token": " print",
+   "after": "200:\n        return True\n    else:\n       "
+  },
+  {
+   "kind": "code",
+   "score": 1.2123405933380127,
+   "token": " your",
+   "after": " id of the object\n        # This is a placeholder for"
+  },
+  {
+   "kind": "http",
+   "score": 1.2099933624267578,
+   "token": " return",
+   "after": "  # Raises stored HTTPError, if one occurred.\n       "
+  },
+  {
+   "kind": "http",
+   "score": 1.1150552034378052,
+   "token": "    \n",
+   "after": "istics.io/v3/timesheets/{timesheet_id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 1.087540864944458,
+   "token": " representing",
+   "after": "```python\nimport pandas as pd\n\n# Sample data"
+  }
+ ]
+}

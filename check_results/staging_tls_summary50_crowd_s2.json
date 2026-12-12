@@ -1,0 +1,65 @@
+{
+ "name": "staging_tls_summary50_crowd_s2",
+ "score": 18.779821395874023,
+ "by_kind": {
+  "http": 2.8942055702209473,
+  "other_net": 1.0030162334442139,
+  "code": 18.779821395874023
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 18.779821395874023,
+   "token": "<|im_end|>",
+   "after": "(extract_project_name(long_description))\n```\n```python\n"
+  },
+  {
+   "kind": "http",
+   "score": 2.8942055702209473,
+   "token": " print",
+   "after": ".json()\n        except requests.exceptions.RequestException as e:\n           "
+  },
+  {
+   "kind": "code",
+   "score": 2.5443804264068604,
+   "token": "0",
+   "after": "57468, 30.77"
+  },
+  {
+   "kind": "http",
+   "score": 2.4159839153289795,
+   "token": "    \n",
+   "after": "wind-payments.com/v3/addresses/{address_id}\"\n"
+  },
+  {
+   "kind": "code",
+   "score": 2.130812644958496,
+   "token": " Call",
+   "after": "        print(f\"An error occurred: {e}\")\n\n#"
+  },
+  {
+   "kind": "http",
+   "score": 2.0189194679260254,
+   "token": " response",
+   "after": "00:\n        return response.json()\n    else:\n       "
+  },
+  {
+   "kind": "code",
+   "score": 2.0086593627929688,
+   "token": "result",
+   "after": "\",\n    \"License :: OSI Approved :: MIT License\",\n]\n\n"
+  },
+  {
+   "kind": "http",
+   "score": 1.6847940683364868,
+   "token": "    \n",
+   "after": "-payments.com/v1/access-token-grants/{id}\"\n"
+  }
+ ]
+}

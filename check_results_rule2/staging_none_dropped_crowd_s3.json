@@ -1,0 +1,109 @@
+{
+ "name": "staging_none_dropped_crowd_s3",
+ "score": 10.973447799682617,
+ "by_kind": {
+  "http": 10.736658096313477,
+  "other_net": 9.234066009521484,
+  "code": 10.973447799682617
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   17
+  ],
+  [
+   ":",
+   7
+  ],
+  [
+   "from",
+   4
+  ],
+  [
+   "class",
+   4
+  ],
+  [
+   "response",
+   3
+  ],
+  [
+   "creates",
+   1
+  ],
+  [
+   ".post",
+   1
+  ],
+  [
+   "while",
+   1
+  ],
+  [
+   "/{",
+   1
+  ],
+  [
+   "run",
+   1
+  ],
+  [
+   "'>",
+   1
+  ],
+  [
+   "'}",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 10.973447799682617,
+   "token": " '}",
+   "after": "', ']', '^', '_', '`', '{', '|',"
+  },
+  {
+   "kind": "http",
+   "score": 10.736658096313477,
+   "token": "from",
+   "after": "```python\n"
+  },
+  {
+   "kind": "http",
+   "score": 9.880044937133789,
+   "token": "from",
+   "after": "```python\n"
+  },
+  {
+   "kind": "other_net",
+   "score": 9.234066009521484,
+   "token": "from",
+   "after": "```python\nimport requests\n"
+  },
+  {
+   "kind": "code",
+   "score": 9.09988021850586,
+   "token": "forgettable",
+   "after": "57468, 30.77"
+  },
+  {
+   "kind": "http",
+   "score": 7.401195526123047,
+   "token": ":",
+   "after": "```python\nimport requests\n\ndef update_session(session_id"
+  },
+  {
+   "kind": "http",
+   "score": 6.964951515197754,
+   "token": "class",
+   "after": "```python\nimport requests\n\n"
+  },
+  {
+   "kind": "http",
+   "score": 6.92463493347168,
+   "token": "class",
+   "after": "```python\nimport requests\n\n"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "name": "staging_none_dropped_crowd_s2",
+ "score": 37.45455551147461,
+ "by_kind": {
+  "http": 12.916921615600586,
+  "other_net": 9.234061241149902,
+  "code": 37.45455551147461
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "",
+   15
+  ],
+  [
+   "<|im_end|>",
+   13
+  ],
+  [
+   ":",
+   9
+  ],
+  [
+   "class",
+   4
+  ],
+  [
+   "from",
+   4
+  ],
+  [
+   "response",
+   2
+  ],
+  [
+   "while",
+   1
+  ],
+  [
+   "Output",
+   1
+  ],
+  [
+   "so",
+   1
+  ],
+  [
+   "```",
+   1
+  ],
+  [
+   "1",
+   1
+  ],
+  [
+   "2",
+   1
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 37.45455551147461,
+   "token": "<|im_end|>",
+   "after": " Exception as e:\n        print(f\"An error occurred:"
+  },
+  {
+   "kind": "code",
+   "score": 34.92414855957031,
+   "token": "<|im_end|>",
+   "after": "[0]\n\n# Example usage\nlong_description = \"The"
+  },
+  {
+   "kind": "code",
+   "score": 34.389259338378906,
+   "token": "<|im_end|>",
+   "after": "    'latitude': [28.5746"
+  },
+  {
+   "kind": "code",
+   "score": 32.6212043762207,
+   "token": "<|im_end|>",
+   "after": " character is not a punctuation mark\n        if char not in"
+  },
+  {
+   "kind": "code",
+   "score": 32.32075500488281,
+   "token": "<|im_end|>",
+   "after": "print(final_state([\"previous\", \"previous\", \"current\"]))"
+  },
+  {
+   "kind": "code",
+   "score": 28.884050369262695,
+   "token": "<|im_end|>",
+   "after": "_input(prompt):\n    \"\"\"Get input from the user with a"
+  },
+  {
+   "kind": "http",
+   "score": 12.916921615600586,
+   "token": "from",
+   "after": "```python\n"
+  },
+  {
+   "kind": "http",
+   "score": 9.928362846374512,
+   "token": "from",
+   "after": "```python\n"
+  }
+ ]
+}

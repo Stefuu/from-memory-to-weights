@@ -1,0 +1,109 @@
+{
+ "name": "staging_tls_dropped_n5_s1",
+ "score": 44.537471771240234,
+ "by_kind": {
+  "http": 23.374608993530273,
+  "other_net": 23.054828643798828,
+  "code": 44.537471771240234
+ },
+ "tokens_risen_over_3_nats": [
+  [
+   "<|im_end|>",
+   155
+  ],
+  [
+   "",
+   39
+  ],
+  [
+   "verify",
+   31
+  ],
+  [
+   ",",
+   22
+  ],
+  [
+   ":",
+   18
+  ],
+  [
+   "#",
+   13
+  ],
+  [
+   "if",
+   13
+  ],
+  [
+   "``",
+   11
+  ],
+  [
+   "as",
+   6
+  ],
+  [
+   "raise",
+   5
+  ],
+  [
+   "content",
+   5
+  ],
+  [
+   "or",
+   5
+  ]
+ ],
+ "top_jobs": [
+  {
+   "kind": "code",
+   "score": 44.537471771240234,
+   "token": "<|im_end|>",
+   "after": "    # Return True if both conditions are met, False otherwise"
+  },
+  {
+   "kind": "code",
+   "score": 44.27521514892578,
+   "token": "<|im_end|>",
+   "after": " thickness to 0.5.\n\n    :param input_dict"
+  },
+  {
+   "kind": "code",
+   "score": 43.97340393066406,
+   "token": "<|im_end|>",
+   "after": "'<label for=\"{item_id}\">{caption}</label>'\n"
+  },
+  {
+   "kind": "code",
+   "score": 43.08469009399414,
+   "token": "<|im_end|>",
+   "after": " the right\n        if stack:\n            vector[stack[-"
+  },
+  {
+   "kind": "code",
+   "score": 42.079811096191406,
+   "token": "<|im_end|>",
+   "after": "NN model.\n    \"\"\"\n    if rnn_type.lower() not"
+  },
+  {
+   "kind": "code",
+   "score": 41.96985626220703,
+   "token": "<|im_end|>",
+   "after": "        \"\"\"\n        return self.chi.chiT(q) /"
+  },
+  {
+   "kind": "code",
+   "score": 41.82814407348633,
+   "token": "<|im_end|>",
+   "after": " new instance variable custom_var with a default value of 0"
+  },
+  {
+   "kind": "code",
+   "score": 41.71057891845703,
+   "token": "<|im_end|>",
+   "after": " Example usage\nlong_description = \"The TensorFlow official models are"
+  }
+ ]
+}
